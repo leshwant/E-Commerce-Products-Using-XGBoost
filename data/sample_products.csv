@@ -1,0 +1,607 @@
+product_id,product_name,product_category,cost_price,current_price,competitor_price,product_demand,available_stock,historical_sales,customer_ratings,discount_percentage,seasonal_info,historical_revenue
+PRD-1001,AeroSound ANC Wireless Headphones,Electronics,75.01,177.41,147.05,70.9,192.0,100.9,4.66,0.0,Holiday Season,17776.33
+PRD-1002,UltraView 27in 4K IPS Monitor,Electronics,225.24,473.99,399.04,20.6,50.0,30.0,4.49,5.0,Back to School,14481.81
+PRD-1003,HyperCharge 100W GaN Station,Electronics,23.05,65.56,53.54,44.7,55.0,80.5,4.17,0.0,Summer Sale,5458.43
+PRD-1004,Lumina RGB Mechanical Keyboard,Electronics,41.83,78.93,78.6,71.3,143.0,72.6,4.73,0.0,Summer Sale,5679.9
+PRD-1005,StudioMic USB-C Condenser,Electronics,42.67,87.46,90.96,55.4,44.0,58.2,,15.0,Regular,5207.65
+PRD-1006,PulseTab Pro 11in Tablet,Electronics,265.31,447.04,423.44,35.1,57.0,39.1,4.22,0.0,Festive Peak,18127.74
+PRD-1007,Merino Wool Crewneck Sweater,Fashion & Apparel,32.9,68.73,74.86,106.9,279.0,99.0,4.19,10.0,Regular,6383.51
+PRD-1008,Nordic Trail Waterproof Jacket,Fashion & Apparel,50.75,121.27,115.53,77.5,48.0,91.0,4.38,15.0,Summer Sale,10298.17
+PRD-1009,UrbanSlim Selvedge Denim,Fashion & Apparel,31.48,60.42,71.6,154.6,129.0,114.3,4.32,0.0,Festive Peak,7031.97
+PRD-1010,CloudKnit Performance Hoodie,Fashion & Apparel,22.61,55.55,44.08,81.3,336.0,182.3,4.46,15.0,Regular,10434.26
+PRD-1011,Classic Leather Chelsea Boots,Fashion & Apparel,57.82,134.52,109.42,32.1,43.0,71.1,4.62,0.0,Regular,9910.53
+PRD-1012,Linen Breeze Tailored Blazer,Fashion & Apparel,47.37,115.4,108.49,37.3,65.0,44.7,4.23,0.0,Summer Sale,5035.51
+PRD-1013,BaristaPro Espresso Machine,Home & Kitchen,144.4,223.27,263.07,52.7,24.0,51.9,3.99,12.0,Regular,11559.0
+PRD-1014,PureAir HEPA Smart Purifier,Home & Kitchen,67.71,129.3,127.37,56.9,84.0,59.3,4.47,12.0,Summer Sale,7689.68
+PRD-1015,NordicCast Dutch Oven 5QT,Home & Kitchen,35.59,98.24,80.13,52.4,107.0,95.2,4.26,12.0,Regular,9649.66
+PRD-1016,Precision Brew Pour-Over Kettle,Home & Kitchen,24.55,48.37,54.98,160.6,242.0,125.9,3.97,12.0,Summer Sale,5933.88
+PRD-1017,ChefEdge Damascus Knife Set,Home & Kitchen,54.46,97.08,108.7,57.1,166.0,59.0,4.08,0.0,Regular,5927.07
+PRD-1018,SilentSpin Countertop Blender,Home & Kitchen,56.04,99.77,107.94,65.8,119.0,56.2,4.4,15.0,Summer Sale,5420.61
+PRD-1019,HydraGlow Vitamin C Serum,Beauty & Personal Care,10.6,30.54,25.62,113.8,232.0,202.8,4.26,0.0,Back to School,6434.05
+PRD-1020,Peptide Barrier Repair Cream,Beauty & Personal Care,14.14,25.35,33.04,198.8,122.0,105.8,,0.0,Festive Peak,2754.97
+PRD-1021,Botanical Scalp Revival Oil,Beauty & Personal Care,9.08,27.52,24.31,103.7,230.0,185.6,3.84,0.0,Regular,5099.55
+PRD-1022,SilkTouch Ionic Hair Dryer,Beauty & Personal Care,53.59,132.07,106.43,42.8,28.0,52.8,4.24,12.0,Festive Peak,6894.33
+PRD-1023,Mineral Sheer SPF 50 Fluid,Beauty & Personal Care,9.91,31.5,26.73,68.6,206.0,112.7,3.79,15.0,Regular,3417.17
+PRD-1024,NightRenew Retinol Elixir,Beauty & Personal Care,16.74,50.79,47.31,126.7,416.0,139.2,4.13,10.0,Summer Sale,7024.34
+PRD-1025,StrideMax Carbon Running Shoes,Sports & Fitness,51.55,138.37,116.81,47.3,132.0,71.1,4.95,0.0,Back to School,9347.6
+PRD-1026,FlexGrip Adjustable Dumbbells,Sports & Fitness,78.87,-19.99,135.94,42.6,22.0,40.1,3.83,0.0,Regular,4636.64
+PRD-1027,AeroMat Alignment Yoga Mat,Sports & Fitness,17.53,38.49,37.65,94.2,116.0,103.4,4.32,20.0,Regular,4019.56
+PRD-1028,HydraFlask Insulated 32oz,Sports & Fitness,10.28,24.68,23.91,173.9,123.0,227.2,3.92,20.0,Regular,5877.01
+PRD-1029,PulseBand Smart Fitness Tracker,Sports & Fitness,42.23,107.52,92.27,64.8,147.0,112.8,4.34,15.0,Regular,12065.09
+PRD-1030,Velocity Weighted Jump Rope,Sports & Fitness,11.63,21.0,25.22,153.9,162.0,129.0,3.69,10.0,Regular,2643.58
+PRD-1031,Chronos Minimalist Steel Watch,Accessories,48.29,132.27,105.53,38.8,164.0,86.5,4.53,10.0,Regular,11928.93
+PRD-1032,Nomad RFID Leather Wallet,Accessories,15.83,42.93,37.59,100.8,215.0,112.0,3.9,15.0,Black Friday,4535.6
+PRD-1033,TechSling Modular Crossbody,Accessories,19.11,39.31,47.28,221.3,295.0,150.8,3.9,20.0,Back to School,5723.28
+PRD-1034,PolarShade Polarized Sunglasses,Accessories,16.57,34.64,,272.6,290.0,148.0,4.74,12.0,Summer Sale,5341.5
+PRD-1035,MagMount Aluminum Laptop Stand,Accessories,18.27,36.29,44.13,207.0,241.0,132.0,3.75,0.0,Festive Peak,4678.71
+PRD-1036,TravelCube Compression 6-Pack,Accessories,14.29,30.1,31.71,201.7,261.0,219.3,4.27,0.0,Regular,6493.1
+PRD-1037,AeroSound ANC Wireless Headphones Pro,Electronics,69.91,178.73,153.32,77.4,287.0,97.8,4.62,10.0,Holiday Season,18337.61
+PRD-1038,UltraView 27in 4K IPS Monitor Pro,Electronics,171.88,335.76,300.65,36.9,38.0,37.5,4.36,10.0,Black Friday,12489.31
+PRD-1039,HyperCharge 100W GaN Station Pro,Electronics,27.65,50.39,61.64,171.4,89.0,145.7,3.49,20.0,Regular,7512.12
+PRD-1040,Lumina RGB Mechanical Keyboard Pro,Electronics,38.31,62.92,81.18,127.9,210.0,66.6,4.07,0.0,Black Friday,4282.15
+PRD-1041,StudioMic USB-C Condenser Pro,Electronics,31.99,61.19,56.92,50.2,105.0,47.7,3.85,5.0,Black Friday,3029.95
+PRD-1042,PulseTab Pro 11in Tablet Pro,Electronics,269.98,335.61,388.02,60.2,73.0,31.0,4.81,12.0,Black Friday,9956.81
+PRD-1043,Merino Wool Crewneck Sweater Pro,Fashion & Apparel,34.6,93.16,86.42,95.5,263.0,140.9,4.46,12.0,Regular,12375.96
+PRD-1044,Nordic Trail Waterproof Jacket Pro,Fashion & Apparel,63.35,160.64,137.57,54.8,108.0,97.3,4.25,12.0,Regular,15800.99
+PRD-1045,UrbanSlim Selvedge Denim Pro,Fashion & Apparel,30.76,65.23,77.91,126.1,62.0,84.3,4.27,10.0,Summer Sale,5348.54
+PRD-1046,CloudKnit Performance Hoodie Pro,Fashion & Apparel,27.24,58.64,60.2,105.3,60.0,111.2,4.02,0.0,Back to School,6446.27
+PRD-1047,Classic Leather Chelsea Boots Pro,Fashion & Apparel,56.84,127.43,120.88,53.7,103.0,55.5,4.17,12.0,Festive Peak,7004.46
+PRD-1048,Linen Breeze Tailored Blazer Pro,Fashion & Apparel,46.21,117.81,103.06,51.9,136.0,70.5,4.35,25.0,Summer Sale,8089.85
+PRD-1049,BaristaPro Espresso Machine Pro,Home & Kitchen,166.32,215.36,270.05,59.5,36.0,45.2,4.71,0.0,Regular,10065.01
+PRD-1050,PureAir HEPA Smart Purifier Pro,Home & Kitchen,87.46,170.58,178.88,67.7,190.0,65.6,4.64,12.0,Regular,11966.25
+PRD-1051,NordicCast Dutch Oven 5QT Pro,Home & Kitchen,39.72,97.72,86.72,46.8,79.0,65.2,4.21,12.0,Regular,6073.34
+PRD-1052,Precision Brew Pour-Over Kettle Pro,Home & Kitchen,32.94,81.45,68.08,65.2,51.0,99.3,4.8,,Summer Sale,8377.1
+PRD-1053,ChefEdge Damascus Knife Set Pro,Home & Kitchen,57.98,90.4,105.84,54.8,78.0,52.7,4.16,0.0,Regular,4759.6
+PRD-1054,SilentSpin Countertop Blender Pro,Home & Kitchen,45.22,102.3,93.72,54.9,68.0,53.3,4.26,15.0,Festive Peak,5482.76
+PRD-1055,HydraGlow Vitamin C Serum Pro,Beauty & Personal Care,12.96,39.7,34.23,155.0,519.0,178.5,4.95,10.0,Holiday Season,7085.28
+PRD-1056,Peptide Barrier Repair Cream Pro,Beauty & Personal Care,12.26,37.75,30.52,57.3,60.0,109.0,4.34,0.0,Regular,4361.0
+PRD-1057,Botanical Scalp Revival Oil Pro,Beauty & Personal Care,9.45,18.45,24.16,426.3,386.0,201.3,4.41,15.0,Festive Peak,3849.92
+PRD-1058,SilkTouch Ionic Hair Dryer Pro,Beauty & Personal Care,49.91,135.03,115.74,49.9,84.0,70.0,3.93,0.0,Festive Peak,9656.02
+PRD-1059,Mineral Sheer SPF 50 Fluid Pro,Beauty & Personal Care,11.16,29.63,25.96,118.2,473.0,158.3,3.73,0.0,Black Friday,5004.26
+PRD-1060,NightRenew Retinol Elixir Pro,Beauty & Personal Care,17.76,43.72,41.68,92.3,97.0,80.5,4.09,25.0,Black Friday,3297.09
+PRD-1061,StrideMax Carbon Running Shoes Pro,Sports & Fitness,59.9,156.61,134.74,48.4,62.0,59.0,4.03,15.0,Black Friday,9703.26
+PRD-1062,FlexGrip Adjustable Dumbbells Pro,Sports & Fitness,89.32,130.99,168.93,108.0,135.0,43.9,4.13,20.0,Festive Peak,5628.12
+PRD-1063,AeroMat Alignment Yoga Mat Pro,Sports & Fitness,16.95,37.54,38.84,105.8,109.0,92.5,4.22,20.0,Regular,3621.91
+PRD-1064,HydraFlask Insulated 32oz Pro,Sports & Fitness,11.29,22.01,26.48,426.4,234.0,194.4,4.54,30.0,Festive Peak,4527.52
+PRD-1065,PulseBand Smart Fitness Tracker Pro,Sports & Fitness,31.88,50.06,62.98,187.0,-15.0,123.0,4.53,0.0,Summer Sale,6553.23
+PRD-1066,Velocity Weighted Jump Rope Pro,Sports & Fitness,11.26,30.08,24.53,90.1,274.0,147.0,3.71,5.0,Holiday Season,4477.94
+PRD-1067,Chronos Minimalist Steel Watch Pro,Accessories,42.38,84.74,91.34,102.6,169.0,87.5,4.45,20.0,Regular,7350.79
+PRD-1068,Nomad RFID Leather Wallet Pro,Accessories,17.67,54.41,45.97,82.7,104.0,166.5,4.14,15.0,Regular,9253.22
+PRD-1069,TechSling Modular Crossbody Pro,Accessories,22.32,38.39,49.3,138.2,70.0,96.5,3.51,0.0,Regular,3712.98
+PRD-1070,PolarShade Polarized Sunglasses Pro,Accessories,16.29,34.06,35.48,130.6,145.0,123.2,4.7,15.0,Regular,4147.2
+PRD-1071,MagMount Aluminum Laptop Stand Pro,Accessories,15.37,27.82,36.58,270.9,262.0,139.3,4.24,10.0,Regular,3745.3
+PRD-1072,TravelCube Compression 6-Pack Pro,Accessories,11.99,31.23,28.0,103.0,144.0,113.5,4.85,5.0,Holiday Season,3649.59
+PRD-1073,AeroSound ANC Wireless Headphones SE,Electronics,58.22,131.13,105.94,26.6,111.0,57.8,4.38,0.0,Regular,7652.76
+PRD-1074,UltraView 27in 4K IPS Monitor SE,Electronics,220.12,401.14,333.24,41.9,66.0,59.3,4.95,0.0,Black Friday,25182.3
+PRD-1075,HyperCharge 100W GaN Station SE,Electronics,25.08,55.38,58.42,154.9,155.0,130.7,3.99,5.0,,7053.37
+PRD-1076,Lumina RGB Mechanical Keyboard SE,Electronics,37.41,53.8,69.88,212.3,120.0,102.7,4.12,15.0,Festive Peak,5826.95
+PRD-1077,StudioMic USB-C Condenser SE,Electronics,33.55,68.5,61.14,47.7,32.0,47.2,4.46,10.0,Holiday Season,3271.51
+PRD-1078,PulseTab Pro 11in Tablet SE,Electronics,274.82,501.27,482.54,26.7,65.0,41.8,3.93,5.0,Regular,21433.06
+PRD-1079,Merino Wool Crewneck Sweater SE,Fashion & Apparel,27.08,54.7,62.14,162.1,144.0,115.7,4.69,5.0,Back to School,6528.83
+PRD-1080,Nordic Trail Waterproof Jacket SE,Fashion & Apparel,59.28,141.61,144.79,85.1,95.0,74.7,4.4,0.0,Black Friday,9977.1
+PRD-1081,UrbanSlim Selvedge Denim SE,Fashion & Apparel,28.25,56.64,67.62,145.4,423.0,146.4,3.91,0.0,Regular,8257.04
+PRD-1082,CloudKnit Performance Hoodie SE,Fashion & Apparel,29.6,63.38,61.6,159.5,77.0,145.1,4.76,15.0,Black Friday,9716.55
+PRD-1083,Classic Leather Chelsea Boots SE,Fashion & Apparel,68.9,113.06,130.51,105.1,132.0,62.5,4.95,0.0,Holiday Season,6962.01
+PRD-1084,Linen Breeze Tailored Blazer SE,Fashion & Apparel,50.25,110.77,113.87,71.5,78.0,54.9,4.67,25.0,Summer Sale,5991.12
+PRD-1085,BaristaPro Espresso Machine SE,Home & Kitchen,147.74,257.7,275.17,52.9,177.0,60.9,4.56,5.0,Regular,15039.37
+PRD-1086,PureAir HEPA Smart Purifier SE,Home & Kitchen,79.36,133.02,148.64,109.6,91.0,80.1,4.42,10.0,Holiday Season,10074.18
+PRD-1087,NordicCast Dutch Oven 5QT SE,Home & Kitchen,39.49,106.66,87.72,91.5,65.0,114.6,4.4,30.0,Holiday Season,11888.63
+PRD-1088,Precision Brew Pour-Over Kettle SE,Home & Kitchen,24.44,58.26,53.91,49.5,214.0,75.6,6.7,0.0,Regular,4456.39
+PRD-1089,ChefEdge Damascus Knife Set SE,Home & Kitchen,54.56,102.13,105.23,78.3,45.0,85.1,4.36,15.0,Regular,8205.03
+PRD-1090,SilentSpin Countertop Blender SE,Home & Kitchen,55.26,95.54,97.98,118.0,317.0,104.2,4.52,5.0,Festive Peak,9731.33
+PRD-1091,HydraGlow Vitamin C Serum SE,Beauty & Personal Care,10.63,22.36,26.5,275.1,183.0,156.4,4.01,20.0,Black Friday,3515.01
+PRD-1092,Peptide Barrier Repair Cream SE,Beauty & Personal Care,12.39,36.16,28.81,101.3,182.0,153.6,4.74,25.0,Regular,5362.26
+PRD-1093,Botanical Scalp Revival Oil SE,Beauty & Personal Care,8.8,22.39,24.15,151.9,188.0,152.0,4.5,10.0,Summer Sale,
+PRD-1094,SilkTouch Ionic Hair Dryer SE,Beauty & Personal Care,45.97,109.34,88.27,40.8,183.0,89.6,3.9,0.0,Regular,10140.9
+PRD-1095,Mineral Sheer SPF 50 Fluid SE,Beauty & Personal Care,8.66,23.02,23.31,148.1,79.0,139.7,4.28,0.0,Holiday Season,3048.87
+PRD-1096,NightRenew Retinol Elixir SE,Beauty & Personal Care,16.88,53.04,42.8,82.3,162.0,137.9,3.96,15.0,Summer Sale,7286.35
+PRD-1097,StrideMax Carbon Running Shoes SE,Sports & Fitness,53.57,117.97,106.03,79.2,223.0,121.3,4.45,0.0,Summer Sale,14372.69
+PRD-1098,FlexGrip Adjustable Dumbbells SE,Sports & Fitness,82.97,158.26,166.5,80.0,95.0,67.8,4.79,10.0,Back to School,11341.55
+PRD-1099,AeroMat Alignment Yoga Mat SE,Sports & Fitness,19.08,40.09,41.23,123.6,301.0,157.0,4.55,0.0,Regular,5870.96
+PRD-1100,HydraFlask Insulated 32oz SE,Sports & Fitness,10.89,33.58,27.81,76.9,87.0,142.5,3.94,15.0,Regular,4640.13
+PRD-1101,PulseBand Smart Fitness Tracker SE,Sports & Fitness,41.38,81.8,78.51,68.9,147.0,83.2,3.56,25.0,Back to School,7259.42
+PRD-1102,Velocity Weighted Jump Rope SE,Sports & Fitness,11.8,23.27,24.04,224.8,587.0,202.3,4.32,12.0,Summer Sale,4590.35
+PRD-1103,Chronos Minimalist Steel Watch SE,Accessories,45.29,100.07,107.17,143.3,286.0,101.5,4.01,25.0,Holiday Season,10533.46
+PRD-1104,Nomad RFID Leather Wallet SE,Accessories,15.05,32.94,37.22,191.7,210.0,172.8,4.37,5.0,Regular,5467.99
+PRD-1105,TechSling Modular Crossbody SE,Accessories,24.92,39.38,51.55,202.1,174.0,90.1,3.93,15.0,Black Friday,3493.53
+PRD-1106,PolarShade Polarized Sunglasses SE,Accessories,17.2,37.11,37.87,151.9,50.0,99.5,4.95,25.0,Holiday Season,3842.74
+PRD-1107,MagMount Aluminum Laptop Stand SE,Accessories,19.96,37.19,45.46,189.7,167.0,146.4,3.76,0.0,Summer Sale,5561.0
+PRD-1108,TravelCube Compression 6-Pack SE,Accessories,15.34,29.25,36.13,301.2,196.0,163.0,4.5,30.0,Regular,4468.33
+PRD-1109,AeroSound ANC Wireless Headphones Gen 2,Electronics,0.0,165.37,138.65,48.2,171.0,94.7,4.03,10.0,Regular,16522.25
+PRD-1110,UltraView 27in 4K IPS Monitor Gen 2,Electronics,222.08,289.23,344.39,36.3,36.0,27.7,4.45,0.0,Regular,8319.7
+PRD-1111,HyperCharge 100W GaN Station Gen 2,Electronics,25.48,48.58,57.33,246.8,229.0,127.7,4.23,20.0,Black Friday,6112.02
+PRD-1112,Lumina RGB Mechanical Keyboard Gen 2,Electronics,40.81,85.65,83.79,68.5,74.0,69.5,4.32,10.0,Summer Sale,6162.26
+PRD-1113,StudioMic USB-C Condenser Gen 2,Electronics,33.03,51.66,60.69,106.1,100.0,56.0,4.69,10.0,Holiday Season,2849.59
+PRD-1114,PulseTab Pro 11in Tablet Gen 2,Electronics,281.21,423.94,492.96,59.2,56.0,45.8,3.89,12.0,Regular,19554.84
+PRD-1115,Merino Wool Crewneck Sweater Gen 2,Fashion & Apparel,34.61,54.22,69.01,143.4,174.0,97.4,3.91,10.0,Regular,5326.29
+PRD-1116,Nordic Trail Waterproof Jacket Gen 2,Fashion & Apparel,50.33,102.47,110.94,59.4,,46.5,4.63,15.0,Regular,5028.03
+PRD-1117,UrbanSlim Selvedge Denim Gen 2,Fashion & Apparel,26.06,65.59,65.3,103.9,115.0,96.3,4.68,25.0,Regular,6475.07
+PRD-1118,CloudKnit Performance Hoodie Gen 2,Fashion & Apparel,22.72,44.4,45.31,148.2,130.0,116.0,4.47,0.0,Black Friday,4829.73
+PRD-1119,Classic Leather Chelsea Boots Gen 2,Fashion & Apparel,57.66,107.22,123.7,71.5,28.0,45.5,4.25,25.0,Regular,4620.32
+PRD-1120,Linen Breeze Tailored Blazer Gen 2,Fashion & Apparel,52.63,130.05,125.83,56.8,186.0,61.4,4.6,0.0,Summer Sale,8070.99
+PRD-1121,BaristaPro Espresso Machine Gen 2,Home & Kitchen,148.16,299.93,294.25,37.3,38.0,35.9,4.35,10.0,Back to School,10169.46
+PRD-1122,PureAir HEPA Smart Purifier Gen 2,Home & Kitchen,81.15,143.97,148.04,123.3,109.0,97.7,4.7,12.0,Holiday Season,13729.65
+PRD-1123,NordicCast Dutch Oven 5QT Gen 2,Home & Kitchen,43.39,99.13,89.91,47.7,40.0,75.0,4.06,5.0,Regular,7666.98
+PRD-1124,Precision Brew Pour-Over Kettle Gen 2,Home & Kitchen,25.56,61.0,52.91,108.0,202.0,111.1,4.28,20.0,Holiday Season,6352.59
+PRD-1125,ChefEdge Damascus Knife Set Gen 2,Home & Kitchen,56.46,131.04,123.5,51.7,37.0,66.5,4.33,0.0,Festive Peak,9143.77
+PRD-1126,SilentSpin Countertop Blender Gen 2,Home & Kitchen,48.92,96.9,82.89,54.0,104.0,81.2,3.84,20.0,Summer Sale,7494.4
+PRD-1127,HydraGlow Vitamin C Serum Gen 2,Beauty & Personal Care,11.6,39.16,31.03,83.5,476.0,161.6,3.75,20.0,Regular,5974.85
+PRD-1128,Peptide Barrier Repair Cream Gen 2,Beauty & Personal Care,14.05,46.22,36.37,67.5,72.0,129.2,3.96,10.0,Summer Sale,6218.04
+PRD-1129,Botanical Scalp Revival Oil Gen 2,Beauty & Personal Care,9.37,27.12,22.33,95.4,99.0,166.3,4.25,10.0,Summer Sale,4432.22
+PRD-1130,SilkTouch Ionic Hair Dryer Gen 2,Beauty & Personal Care,39.27,83.94,81.37,43.5,44.0,63.6,3.75,0.0,Regular,5672.91
+PRD-1131,Mineral Sheer SPF 50 Fluid Gen 2,Beauty & Personal Care,10.59,23.11,28.82,311.1,188.0,162.5,4.56,20.0,Festive Peak,3773.57
+PRD-1132,NightRenew Retinol Elixir Gen 2,Beauty & Personal Care,18.66,48.79,43.29,135.2,314.0,173.9,4.65,25.0,Regular,8030.24
+PRD-1133,StrideMax Carbon Running Shoes Gen 2,Sports & Fitness,62.93,128.61,123.88,71.4,44.0,87.0,4.14,12.0,Summer Sale,10892.47
+PRD-1134,FlexGrip Adjustable Dumbbells Gen 2,Sports & Fitness,82.48,134.39,166.11,164.3,163.0,79.0,4.77,15.0,Black Friday,11275.83
+PRD-1135,AeroMat Alignment Yoga Mat Gen 2,Sports & Fitness,19.99,47.27,45.34,151.6,170.0,135.9,4.42,30.0,Festive Peak,6299.52
+PRD-1136,HydraFlask Insulated 32oz Gen 2,Sports & Fitness,10.45,26.29,22.56,90.4,63.0,111.6,3.99,25.0,Back to School,2813.13
+PRD-1137,PulseBand Smart Fitness Tracker Gen 2,Sports & Fitness,32.92,84.05,67.41,34.7,37.0,77.1,3.81,5.0,Regular,6542.46
+PRD-1138,Velocity Weighted Jump Rope Gen 2,Sports & Fitness,11.25,22.99,26.58,365.8,228.0,201.2,4.17,12.0,Black Friday,4360.45
+PRD-1139,Chronos Minimalist Steel Watch Gen 2,Accessories,44.5,107.96,112.84,72.5,127.0,70.9,,12.0,Regular,7584.45
+PRD-1140,Nomad RFID Leather Wallet Gen 2,Accessories,16.28,46.78,37.51,59.4,192.0,159.2,3.99,0.0,Summer Sale,7381.34
+PRD-1141,TechSling Modular Crossbody Gen 2,Accessories,22.12,48.36,49.38,126.8,86.0,143.9,4.45,12.0,Regular,6928.81
+PRD-1142,PolarShade Polarized Sunglasses Gen 2,Accessories,19.03,48.57,40.9,104.4,465.0,154.6,4.28,15.0,Summer Sale,7646.7
+PRD-1143,MagMount Aluminum Laptop Stand Gen 2,Accessories,18.64,53.57,42.53,6400.0,272.0,144.7,4.01,10.0,Black Friday,7442.83
+PRD-1144,TravelCube Compression 6-Pack Gen 2,Accessories,11.5,27.22,25.07,80.4,316.0,108.1,3.51,20.0,Regular,2800.12
+PRD-1145,AeroSound ANC Wireless Headphones Lite,Electronics,63.86,155.92,127.9,39.7,97.0,73.6,4.44,15.0,Regular,11111.7
+PRD-1146,UltraView 27in 4K IPS Monitor Lite,Electronics,172.24,336.45,298.64,43.3,91.0,52.0,4.19,10.0,Black Friday,17368.62
+PRD-1147,HyperCharge 100W GaN Station Lite,Electronics,22.12,38.11,44.74,175.9,166.0,147.9,4.24,10.0,Regular,5345.2
+PRD-1148,Lumina RGB Mechanical Keyboard Lite,Electronics,41.49,68.79,77.93,122.3,286.0,98.8,4.4,25.0,Summer Sale,7271.09
+PRD-1149,StudioMic USB-C Condenser Lite,Electronics,43.42,110.91,94.67,46.0,92.0,76.2,4.71,0.0,Regular,8532.0
+PRD-1150,PulseTab Pro 11in Tablet Lite,Electronics,269.87,346.34,394.87,90.8,156.0,53.1,4.59,20.0,Holiday Season,17912.66
+PRD-1151,Merino Wool Crewneck Sweater Lite,Fashion & Apparel,29.8,85.55,68.54,32.8,99.0,76.1,3.68,12.0,Regular,6919.86
+PRD-1152,Nordic Trail Waterproof Jacket Lite,Fashion & Apparel,60.67,119.28,138.73,124.7,47.0,98.4,4.6,20.0,Regular,12029.16
+PRD-1153,UrbanSlim Selvedge Denim Lite,Fashion & Apparel,26.68,73.18,58.01,49.2,187.0,97.3,4.38,10.0,Summer Sale,6999.11
+PRD-1154,CloudKnit Performance Hoodie Lite,Fashion & Apparel,23.72,47.44,44.88,70.9,244.0,125.2,3.52,0.0,Regular,5597.76
+PRD-1155,Classic Leather Chelsea Boots Lite,Fashion & Apparel,67.83,118.04,137.55,109.0,160.0,80.8,3.97,10.0,Summer Sale,10182.55
+PRD-1156,Linen Breeze Tailored Blazer Lite,Fashion & Apparel,46.9,101.81,114.67,80.9,84.0,65.3,3.94,15.0,Regular,6355.36
+PRD-1157,BaristaPro Espresso Machine Lite,Home & Kitchen,154.84,364.22,295.64,21.7,14.0,40.2,4.18,5.0,Regular,14440.86
+PRD-1158,PureAir HEPA Smart Purifier Lite,Home & Kitchen,87.97,126.12,162.06,102.2,180.0,56.5,4.53,12.0,Black Friday,7475.94
+PRD-1159,NordicCast Dutch Oven 5QT Lite,Home & Kitchen,38.53,87.26,72.05,44.5,104.0,58.3,3.88,12.0,Festive Peak,5249.91
+PRD-1160,Precision Brew Pour-Over Kettle Lite,Home & Kitchen,31.87,75.07,65.43,52.4,102.0,74.8,4.5,15.0,Regular,5617.5
+PRD-1161,ChefEdge Damascus Knife Set Lite,Home & Kitchen,60.21,136.56,116.8,45.7,94.0,70.9,4.14,5.0,Festive Peak,10082.29
+PRD-1162,SilentSpin Countertop Blender Lite,Home & Kitchen,53.19,142.48,112.03,55.9,55.0,106.8,3.92,12.0,Summer Sale,15030.19
+PRD-1163,HydraGlow Vitamin C Serum Lite,Beauty & Personal Care,10.77,29.25,30.5,157.3,207.0,181.6,3.74,20.0,Regular,5429.65
+PRD-1164,Peptide Barrier Repair Cream Lite,Beauty & Personal Care,11.88,31.98,28.3,81.6,366.0,123.7,4.13,10.0,Regular,3696.12
+PRD-1165,Botanical Scalp Revival Oil Lite,Beauty & Personal Care,11.61,29.84,25.95,180.0,222.0,188.1,4.26,20.0,Festive Peak,5832.36
+PRD-1166,SilkTouch Ionic Hair Dryer Lite,Beauty & Personal Care,42.25,98.81,78.52,50.2,93.0,76.6,4.14,12.0,Festive Peak,7515.37
+PRD-1167,Mineral Sheer SPF 50 Fluid Lite,Beauty & Personal Care,8.63,27.26,14999.0,111.5,625.0,212.4,3.5,12.0,Regular,5653.97
+PRD-1168,NightRenew Retinol Elixir Lite,Beauty & Personal Care,14.59,28.2,34.29,142.4,181.0,89.5,4.08,30.0,Regular,2552.25
+PRD-1169,StrideMax Carbon Running Shoes Lite,Sports & Fitness,59.05,150.54,137.86,63.9,86.0,80.9,4.24,15.0,Summer Sale,12684.35
+PRD-1170,FlexGrip Adjustable Dumbbells Lite,Sports & Fitness,78.51,160.56,134.04,30.2,63.0,36.3,3.85,15.0,Black Friday,5671.39
+PRD-1171,AeroMat Alignment Yoga Mat Lite,Sports & Fitness,19.34,43.46,47.58,148.1,267.0,146.6,4.12,5.0,Back to School,6045.74
+PRD-1172,HydraFlask Insulated 32oz Lite,Sports & Fitness,12.83,25.61,32.07,180.6,164.0,135.6,3.94,10.0,Regular,3590.81
+PRD-1173,PulseBand Smart Fitness Tracker Lite,Sports & Fitness,39.55,81.73,80.16,126.4,231.0,115.9,4.72,25.0,Summer Sale,8904.72
+PRD-1174,Velocity Weighted Jump Rope Lite,Sports & Fitness,11.04,28.31,27.85,144.2,148.0,119.4,4.76,30.0,Summer Sale,3188.64
+PRD-1175,Chronos Minimalist Steel Watch Lite,Accessories,44.41,123.71,108.38,59.4,62.0,109.3,4.2,12.0,Regular,13192.57
+PRD-1176,Nomad RFID Leather Wallet Lite,Accessories,14.7,34.3,38.98,326.4,610.0,207.6,4.49,10.0,Festive Peak,6845.48
+PRD-1177,TechSling Modular Crossbody Lite,Accessories,20.35,45.83,43.12,142.4,424.0,145.5,4.56,30.0,Back to School,6391.8
+PRD-1178,PolarShade Polarized Sunglasses Lite,Accessories,21.34,48.23,48.78,258.3,224.0,180.7,4.88,30.0,Holiday Season,8496.58
+PRD-1179,MagMount Aluminum Laptop Stand Lite,Accessories,18.04,43.22,39.61,79.8,73.0,127.9,4.23,15.0,Regular,5799.11
+PRD-1180,TravelCube Compression 6-Pack Lite,Accessories,11.93,31.13,29.7,129.4,206.0,182.7,4.18,5.0,Regular,5341.04
+PRD-1181,AeroSound ANC Wireless Headphones Plus,Electronics,70.57,149.65,124.57,51.1,47.0,79.1,4.46,12.0,Summer Sale,12488.69
+PRD-1182,UltraView 27in 4K IPS Monitor Plus,Electronics,175.64,344.65,329.58,41.9,72.0,52.2,4.4,0.0,Festive Peak,19132.08
+PRD-1183,HyperCharge 100W GaN Station Plus,Electronics,22.61,44.53,47.02,97.2,76.0,137.6,3.73,0.0,Regular,6250.86
+PRD-1184,Lumina RGB Mechanical Keyboard Plus,Electronics,48.58,114.17,101.03,51.4,43.0,73.6,4.69,10.0,Back to School,8077.74
+PRD-1185,StudioMic USB-C Condenser Plus,Electronics,37.27,81.41,68.49,34.9,140.0,46.6,4.12,0.0,Holiday Season,3534.55
+PRD-1186,PulseTab Pro 11in Tablet Plus,Electronics,280.77,626.95,495.7,30.6,99.0,44.6,4.5,0.0,Black Friday,27638.04
+PRD-1187,Merino Wool Crewneck Sweater Plus,Fashion & Apparel,28.55,54.08,67.68,232.4,145.0,112.0,4.69,20.0,Summer Sale,6254.64
+PRD-1188,Nordic Trail Waterproof Jacket Plus,Fashion & Apparel,48.57,99.61,99.49,70.1,121.0,90.6,4.01,15.0,Regular,9469.05
+PRD-1189,UrbanSlim Selvedge Denim Plus,Fashion & Apparel,30.46,68.77,76.92,107.7,160.0,78.7,3.88,30.0,Regular,5087.33
+PRD-1190,CloudKnit Performance Hoodie Plus,Fashion & Apparel,28.5,54.15,57.96,160.0,361.0,124.6,4.08,10.0,Black Friday,6889.53
+PRD-1191,Classic Leather Chelsea Boots Plus,Fashion & Apparel,70.74,123.0,147.54,76.8,27.0,54.3,4.23,15.0,Regular,6598.82
+PRD-1192,Linen Breeze Tailored Blazer Plus,Fashion & Apparel,44.88,95.87,88.81,30.8,51.0,4800.0,3.84,12.0,Regular,3973.46
+PRD-1193,BaristaPro Espresso Machine Plus,Home & Kitchen,184.06,330.53,319.1,34.4,60.0,43.0,4.04,0.0,Back to School,14775.54
+PRD-1194,PureAir HEPA Smart Purifier Plus,Home & Kitchen,66.11,147.81,127.73,76.2,271.0,95.6,4.46,15.0,Festive Peak,13225.26
+PRD-1195,NordicCast Dutch Oven 5QT Plus,Home & Kitchen,43.09,77.23,82.61,118.8,119.0,110.4,4.72,0.0,Summer Sale,9096.82
+PRD-1196,Precision Brew Pour-Over Kettle Plus,Home & Kitchen,24.77,56.57,45.2,52.1,289.0,98.3,4.38,10.0,Regular,5562.71
+PRD-1197,ChefEdge Damascus Knife Set Plus,Home & Kitchen,53.82,129.34,107.16,40.7,79.0,55.4,3.79,5.0,Black Friday,6850.93
+PRD-1198,SilentSpin Countertop Blender Plus,Home & Kitchen,41.68,67.3,77.89,96.7,92.0,65.2,4.15,0.0,Festive Peak,4295.11
+PRD-1199,HydraGlow Vitamin C Serum Plus,Beauty & Personal Care,11.48,35.44,29.45,117.2,84.0,142.5,4.56,0.0,Holiday Season,4784.31
+PRD-1200,Peptide Barrier Repair Cream Plus,Beauty & Personal Care,15.32,42.08,35.67,122.1,476.0,162.8,4.14,12.0,Festive Peak,6698.65
+PRD-1201,Botanical Scalp Revival Oil Plus,Beauty & Personal Care,10.17,21.83,25.61,195.8,84.0,123.6,4.67,0.0,Holiday Season,2600.07
+PRD-1202,SilkTouch Ionic Hair Dryer Plus,Beauty & Personal Care,39.15,66.77,77.61,75.5,30.0,65.9,4.31,10.0,Regular,4107.66
+PRD-1203,Mineral Sheer SPF 50 Fluid Plus,Beauty & Personal Care,10.42,35.36,28.45,109.9,386.0,202.8,4.29,10.0,Regular,7568.07
+PRD-1204,NightRenew Retinol Elixir Plus,Beauty & Personal Care,17.61,45.2,49.11,174.0,95.0,149.1,4.03,0.0,Holiday Season,6886.72
+PRD-1205,StrideMax Carbon Running Shoes Plus,Sports & Fitness,61.7,151.83,141.47,49.9,55.0,83.4,3.94,0.0,Regular,12246.4
+PRD-1206,FlexGrip Adjustable Dumbbells Plus,Sports & Fitness,86.64,154.31,171.35,61.8,68.0,56.3,4.4,10.0,Regular,8392.55
+PRD-1207,AeroMat Alignment Yoga Mat Plus,Sports & Fitness,16.05,36.64,34.76,148.4,351.0,187.8,4.47,20.0,Regular,7206.73
+PRD-1208,HydraFlask Insulated 32oz Plus,Sports & Fitness,12.23,32.06,27.04,98.3,167.0,130.7,4.77,5.0,Holiday Season,4319.91
+PRD-1209,PulseBand Smart Fitness Tracker Plus,Sports & Fitness,37.56,65.45,82.32,150.1,224.0,78.1,4.37,5.0,Festive Peak,4886.92
+PRD-1210,Velocity Weighted Jump Rope Plus,Sports & Fitness,11.44,27.33,27.6,155.3,433.0,144.3,4.13,0.0,Holiday Season,3933.99
+PRD-1211,Chronos Minimalist Steel Watch Plus,Accessories,39.14,101.55,81.67,32.9,89.0,77.8,4.05,5.0,Regular,8341.23
+PRD-1212,Nomad RFID Leather Wallet Plus,Accessories,16.2,28.37,36.36,236.2,316.0,110.3,4.19,5.0,Festive Peak,3238.08
+PRD-1213,TechSling Modular Crossbody Plus,Accessories,19.5,39.88,41.91,112.2,145.0,118.0,4.52,5.0,Regular,4506.19
+PRD-1214,PolarShade Polarized Sunglasses Plus,Accessories,20.01,43.88,46.7,166.0,429.0,147.2,4.13,15.0,Summer Sale,6479.01
+PRD-1215,MagMount Aluminum Laptop Stand Plus,Accessories,19.42,37.53,38.17,129.7,112.0,104.6,4.6,95.0,Summer Sale,4063.87
+PRD-1216,TravelCube Compression 6-Pack Plus,Accessories,14.12,39.13,36.0,184.1,109.0,206.7,4.04,15.0,Black Friday,8151.8
+PRD-1217,AeroSound ANC Wireless Headphones Studio,Electronics,77.01,155.11,158.52,58.4,38.0,61.2,3.93,5.0,Festive Peak,9843.86
+PRD-1218,UltraView 27in 4K IPS Monitor Studio,Electronics,183.18,393.49,348.76,17.3,66.0,27.5,3.82,5.0,Regular,10128.91
+PRD-1219,HyperCharge 100W GaN Station Studio,Electronics,26.11,69.62,60.36,82.1,133.0,110.6,4.56,10.0,Summer Sale,7805.8
+PRD-1220,Lumina RGB Mechanical Keyboard Studio,Electronics,51.85,86.91,90.53,57.3,125.0,66.1,4.25,5.0,Regular,5741.77
+PRD-1221,StudioMic USB-C Condenser Studio,Electronics,32.34,56.02,57.77,84.2,64.0,60.0,4.65,5.0,Holiday Season,3360.26
+PRD-1222,PulseTab Pro 11in Tablet Studio,Electronics,232.34,335.51,403.23,76.3,48.0,36.9,4.49,15.0,Black Friday,11633.53
+PRD-1223,Merino Wool Crewneck Sweater Studio,Fashion & Apparel,27.63,59.44,65.33,185.5,76.0,140.2,4.74,0.0,Black Friday,7815.82
+PRD-1224,Nordic Trail Waterproof Jacket Studio,Fashion & Apparel,49.67,108.14,110.16,94.9,46.0,98.7,4.14,10.0,Summer Sale,11167.58
+PRD-1225,UrbanSlim Selvedge Denim Studio,Fashion & Apparel,29.07,80.49,72.78,82.2,123.0,108.3,4.45,5.0,Summer Sale,8505.82
+PRD-1226,CloudKnit Performance Hoodie Studio,Fashion & Apparel,24.06,41.81,49.9,166.7,266.0,141.6,3.52,12.0,Regular,5702.75
+PRD-1227,Classic Leather Chelsea Boots Studio,Fashion & Apparel,52.26,112.9,97.63,37.2,53.0,46.5,4.95,0.0,Festive Peak,5146.37
+PRD-1228,Linen Breeze Tailored Blazer Studio,Fashion & Apparel,50.03,110.95,124.11,81.2,145.0,72.7,4.07,0.0,Back to School,8351.85
+PRD-1229,BaristaPro Espresso Machine Studio,Home & Kitchen,183.8,323.71,308.57,63.1,171.0,57.5,4.44,5.0,Holiday Season,18710.88
+PRD-1230,PureAir HEPA Smart Purifier Studio,Home & Kitchen,68.37,125.18,121.02,44.3,100.0,53.2,4.0,25.0,Regular,6283.78
+PRD-1231,NordicCast Dutch Oven 5QT Studio,Home & Kitchen,45.64,96.02,85.75,88.4,118.0,98.8,4.34,15.0,Black Friday,9748.78
+PRD-1232,Precision Brew Pour-Over Kettle Studio,Home & Kitchen,29.11,60.9,61.68,76.4,92.0,80.1,4.3,30.0,Regular,4865.37
+PRD-1233,ChefEdge Damascus Knife Set Studio,Home & Kitchen,49.69,102.71,96.61,68.7,144.0,71.6,4.53,12.0,Festive Peak,7392.65
+PRD-1234,SilentSpin Countertop Blender Studio,Home & Kitchen,42.85,80.44,77.78,58.9,100.0,80.0,3.47,15.0,Regular,6646.03
+PRD-1235,HydraGlow Vitamin C Serum Studio,Beauty & Personal Care,11.98,30.38,32.45,248.0,189.0,164.1,4.54,20.0,Festive Peak,4736.19
+PRD-1236,Peptide Barrier Repair Cream Studio,Beauty & Personal Care,13.54,39.01,38.14,141.7,207.0,186.2,4.95,0.0,Regular,7540.78
+PRD-1237,Botanical Scalp Revival Oil Studio,Beauty & Personal Care,8.78,28.32,22.5,125.7,236.0,190.5,4.42,0.0,Holiday Season,5177.24
+PRD-1238,SilkTouch Ionic Hair Dryer Studio,Beauty & Personal Care,46.44,96.42,86.46,40.7,155.0,51.3,4.6,20.0,Regular,5249.01
+PRD-1239,Mineral Sheer SPF 50 Fluid Studio,Beauty & Personal Care,10.05,23.86,24.39,131.3,102.0,199.2,3.66,0.0,Regular,4785.26
+PRD-1240,NightRenew Retinol Elixir Studio,Beauty & Personal Care,14.33,35.99,37.83,175.7,481.0,167.0,4.33,25.0,Regular,6287.24
+PRD-1241,StrideMax Carbon Running Shoes Studio,Sports & Fitness,58.85,145.69,130.19,82.5,128.0,111.1,4.22,25.0,Back to School,16208.22
+PRD-1242,FlexGrip Adjustable Dumbbells Studio,Sports & Fitness,86.99,135.25,151.98,70.4,41.0,42.2,4.4,10.0,Holiday Season,5542.91
+PRD-1243,AeroMat Alignment Yoga Mat Studio,Sports & Fitness,18.18,52.89,42.18,57.8,140.0,109.8,4.12,15.0,Regular,5902.99
+PRD-1244,HydraFlask Insulated 32oz Studio,Sports & Fitness,13.13,33.94,31.6,118.7,563.0,196.9,4.21,0.0,Regular,6229.78
+PRD-1245,PulseBand Smart Fitness Tracker Studio,Sports & Fitness,39.43,90.39,86.62,83.3,215.0,73.8,3.7,15.0,Black Friday,6984.76
+PRD-1246,Velocity Weighted Jump Rope Studio,Sports & Fitness,9.97,20.04,20.21,145.8,261.0,145.4,4.71,0.0,Summer Sale,3074.19
+PRD-1247,Chronos Minimalist Steel Watch Studio,Accessories,39.7,107.11,86.73,56.1,134.0,105.4,3.74,10.0,Holiday Season,11221.03
+PRD-1248,Nomad RFID Leather Wallet Studio,Accessories,12.76,31.54,29.22,125.6,375.0,197.8,3.7,15.0,Regular,6232.36
+PRD-1249,TechSling Modular Crossbody Studio,Accessories,20.51,39.65,45.96,318.0,504.0,173.4,4.84,20.0,Holiday Season,7290.96
+PRD-1250,PolarShade Polarized Sunglasses Studio,Accessories,18.69,42.63,45.44,144.9,409.0,142.1,4.49,5.0,Regular,6168.1
+PRD-1251,MagMount Aluminum Laptop Stand Studio,Accessories,17.25,32.59,37.51,286.9,212.0,185.0,4.81,0.0,Festive Peak,5852.78
+PRD-1252,TravelCube Compression 6-Pack Studio,Accessories,14.14,39.25,35.5,165.1,383.0,199.5,4.02,30.0,Summer Sale,7778.71
+PRD-1253,AeroSound ANC Wireless Headphones Eco,Electronics,66.24,109.04,133.78,115.4,81.0,73.8,4.12,20.0,Summer Sale,8391.69
+PRD-1254,UltraView 27in 4K IPS Monitor Eco,Electronics,168.45,294.62,293.74,48.4,55.0,44.4,4.62,10.0,Summer Sale,13082.93
+PRD-1255,HyperCharge 100W GaN Station Eco,Electronics,26.83,55.63,59.34,120.6,162.0,130.0,4.07,20.0,Regular,6967.43
+PRD-1256,Lumina RGB Mechanical Keyboard Eco,Electronics,40.78,99.31,79.24,75.8,73.0,113.5,4.3,20.0,Holiday Season,11776.12
+PRD-1257,StudioMic USB-C Condenser Eco,Electronics,37.0,89.46,80.01,80.1,107.0,88.6,4.53,10.0,Black Friday,7626.49
+PRD-1258,PulseTab Pro 11in Tablet Eco,Electronics,254.05,404.21,454.9,39.8,125.0,38.1,3.64,20.0,Regular,14348.55
+PRD-1259,Merino Wool Crewneck Sweater Eco,Fashion & Apparel,32.45,73.78,78.09,132.9,67.0,128.2,4.07,0.0,Festive Peak,9978.88
+PRD-1260,Nordic Trail Waterproof Jacket Eco,Fashion & Apparel,50.85,105.47,112.96,65.1,138.0,73.6,4.15,10.0,Regular,7844.42
+PRD-1261,UrbanSlim Selvedge Denim Eco,Fashion & Apparel,32.69,80.22,69.29,52.9,125.0,93.6,4.68,15.0,Regular,7219.82
+PRD-1262,CloudKnit Performance Hoodie Eco,Fashion & Apparel,29.24,68.79,56.45,89.9,163.0,148.6,4.19,20.0,Festive Peak,10440.85
+PRD-1263,Classic Leather Chelsea Boots Eco,Fashion & Apparel,54.2,86.48,108.42,180.9,247.0,85.5,4.75,10.0,Festive Peak,7704.09
+PRD-1264,Linen Breeze Tailored Blazer Eco,Fashion & Apparel,41.12,91.52,96.9,47.5,23.0,49.8,4.27,10.0,Regular,4304.59
+PRD-1265,BaristaPro Espresso Machine Eco,Home & Kitchen,158.31,295.33,263.74,35.9,93.0,44.8,4.11,10.0,Holiday Season,13675.03
+PRD-1266,PureAir HEPA Smart Purifier Eco,Home & Kitchen,87.97,183.64,169.11,92.7,104.0,96.9,4.17,15.0,Black Friday,16701.81
+PRD-1267,NordicCast Dutch Oven 5QT Eco,Home & Kitchen,36.98,67.66,72.68,58.0,163.0,57.3,4.74,0.0,Regular,3627.22
+PRD-1268,Precision Brew Pour-Over Kettle Eco,Home & Kitchen,28.84,59.74,55.82,75.9,72.0,113.6,3.89,25.0,Regular,7219.58
+PRD-1269,ChefEdge Damascus Knife Set Eco,Home & Kitchen,63.29,109.17,124.85,66.7,66.0,59.8,4.07,15.0,Regular,6696.39
+PRD-1270,SilentSpin Countertop Blender Eco,Home & Kitchen,51.99,89.9,94.31,92.0,103.0,78.3,4.52,15.0,Summer Sale,6752.82
+PRD-1271,HydraGlow Vitamin C Serum Eco,Beauty & Personal Care,10.57,29.16,25.16,134.0,231.0,196.7,4.32,10.0,Summer Sale,6088.73
+PRD-1272,Peptide Barrier Repair Cream Eco,Beauty & Personal Care,13.81,37.2,37.27,98.9,127.0,101.1,4.52,10.0,Regular,3562.87
+PRD-1273,Botanical Scalp Revival Oil Eco,Beauty & Personal Care,10.29,22.06,28.32,207.8,83.0,124.7,4.94,10.0,Regular,2664.06
+PRD-1274,SilkTouch Ionic Hair Dryer Eco,Beauty & Personal Care,46.91,73.08,86.57,88.0,83.0,75.1,3.79,12.0,Regular,5122.74
+PRD-1275,Mineral Sheer SPF 50 Fluid Eco,Beauty & Personal Care,8.33,15.55,18.6,349.7,136.0,243.3,4.95,12.0,Back to School,3626.54
+PRD-1276,NightRenew Retinol Elixir Eco,Beauty & Personal Care,15.73,49.52,39.8,104.7,430.0,142.3,4.4,30.0,Summer Sale,6610.25
+PRD-1277,StrideMax Carbon Running Shoes Eco,Sports & Fitness,57.85,108.78,129.87,95.0,75.0,66.7,4.1,15.0,Summer Sale,6782.75
+PRD-1278,FlexGrip Adjustable Dumbbells Eco,Sports & Fitness,103.82,140.61,166.65,72.4,86.0,62.9,4.2,0.0,Back to School,8677.44
+PRD-1279,AeroMat Alignment Yoga Mat Eco,Sports & Fitness,18.76,41.27,39.2,93.2,80.0,118.2,4.34,15.0,Summer Sale,4544.29
+PRD-1280,HydraFlask Insulated 32oz Eco,Sports & Fitness,10.99,23.98,28.29,283.9,639.0,221.0,4.46,10.0,Regular,5578.03
+PRD-1281,PulseBand Smart Fitness Tracker Eco,Sports & Fitness,39.75,91.84,74.37,32.3,87.0,68.1,4.2,5.0,Regular,6514.59
+PRD-1282,Velocity Weighted Jump Rope Eco,Sports & Fitness,9.62,20.16,22.56,158.8,195.0,156.1,4.01,5.0,Regular,3133.38
+PRD-1283,Chronos Minimalist Steel Watch Eco,Accessories,39.76,102.8,100.49,98.8,265.0,92.7,3.89,12.0,Festive Peak,9233.67
+PRD-1284,Nomad RFID Leather Wallet Eco,Accessories,15.69,31.18,35.21,237.9,340.0,180.1,4.65,12.0,Regular,5868.57
+PRD-1285,TechSling Modular Crossbody Eco,Accessories,22.59,51.74,51.44,81.0,172.0,88.5,4.21,0.0,Holiday Season,4415.43
+PRD-1286,PolarShade Polarized Sunglasses Eco,Accessories,16.51,44.94,42.13,126.7,367.0,124.3,4.91,0.0,Festive Peak,5791.0
+PRD-1287,MagMount Aluminum Laptop Stand Eco,Accessories,16.36,47.16,37.64,54.9,249.0,131.0,3.9,5.0,Regular,6239.14
+PRD-1288,TravelCube Compression 6-Pack Eco,Accessories,11.54,30.89,25.59,77.3,126.0,106.0,3.86,10.0,Black Friday,3150.62
+PRD-1289,AeroSound ANC Wireless Headphones Max,Electronics,73.44,114.48,150.12,193.6,209.0,111.6,4.69,12.0,Summer Sale,13222.26
+PRD-1290,UltraView 27in 4K IPS Monitor Max,Electronics,194.36,426.04,344.22,31.2,99.0,51.9,4.95,20.0,Regular,22466.25
+PRD-1291,HyperCharge 100W GaN Station Max,Electronics,21.4,37.59,41.75,179.5,187.0,168.5,4.82,10.0,Regular,6253.84
+PRD-1292,Lumina RGB Mechanical Keyboard Max,Electronics,47.91,70.48,91.72,235.0,345.0,117.8,4.77,20.0,Festive Peak,8113.65
+PRD-1293,StudioMic USB-C Condenser Max,Electronics,39.79,65.49,74.81,175.9,125.0,94.8,4.95,12.0,Black Friday,6168.13
+PRD-1294,PulseTab Pro 11in Tablet Max,Electronics,276.6,599.73,485.08,15.0,11.0,24.7,3.58,30.0,Summer Sale,14585.78
+PRD-1295,Merino Wool Crewneck Sweater Max,Fashion & Apparel,37.25,97.69,77.6,57.1,178.0,94.7,4.42,12.0,Festive Peak,9818.15
+PRD-1296,Nordic Trail Waterproof Jacket Max,Fashion & Apparel,50.05,126.89,115.21,61.9,95.0,86.0,4.77,12.0,Regular,10565.49
+PRD-1297,UrbanSlim Selvedge Denim Max,Fashion & Apparel,27.64,60.69,60.92,80.9,174.0,88.2,4.68,0.0,Back to School,5298.0
+PRD-1298,CloudKnit Performance Hoodie Max,Fashion & Apparel,22.71,49.28,43.41,106.3,202.0,161.6,4.39,20.0,Regular,7744.39
+PRD-1299,Classic Leather Chelsea Boots Max,Fashion & Apparel,73.08,163.18,137.12,53.5,96.0,83.7,4.39,15.0,Festive Peak,13846.57
+PRD-1300,Linen Breeze Tailored Blazer Max,Fashion & Apparel,42.34,81.31,87.19,78.4,165.0,59.7,4.4,0.0,Holiday Season,5169.79
+PRD-1301,BaristaPro Espresso Machine Max,Home & Kitchen,178.71,365.47,326.56,36.3,170.0,55.6,4.66,0.0,Regular,20919.71
+PRD-1302,PureAir HEPA Smart Purifier Max,Home & Kitchen,83.5,170.15,140.52,55.0,122.0,98.0,4.7,0.0,Summer Sale,16654.89
+PRD-1303,NordicCast Dutch Oven 5QT Max,Home & Kitchen,36.1,77.43,68.04,43.6,35.0,66.5,4.6,0.0,Regular,5293.21
+PRD-1304,Precision Brew Pour-Over Kettle Max,Home & Kitchen,27.21,45.49,56.23,268.8,407.0,138.4,4.41,25.0,Festive Peak,6427.49
+PRD-1305,ChefEdge Damascus Knife Set Max,Home & Kitchen,56.94,79.28,100.03,100.6,150.0,72.0,4.13,0.0,Regular,5425.61
+PRD-1306,SilentSpin Countertop Blender Max,Home & Kitchen,41.38,70.13,75.25,120.5,59.0,93.8,4.45,20.0,Festive Peak,6861.69
+PRD-1307,HydraGlow Vitamin C Serum Max,Beauty & Personal Care,10.42,28.93,28.6,95.3,51.0,107.6,4.04,0.0,Back to School,3310.77
+PRD-1308,Peptide Barrier Repair Cream Max,Beauty & Personal Care,13.45,40.32,32.86,62.4,107.0,97.7,4.0,25.0,Regular,3854.08
+PRD-1309,Botanical Scalp Revival Oil Max,Beauty & Personal Care,11.39,35.78,28.28,64.1,174.0,97.2,4.63,5.0,Summer Sale,3384.7
+PRD-1310,SilkTouch Ionic Hair Dryer Max,Beauty & Personal Care,39.31,83.09,74.06,36.7,62.0,58.8,4.06,10.0,Regular,5065.86
+PRD-1311,Mineral Sheer SPF 50 Fluid Max,Beauty & Personal Care,8.43,24.45,22.87,205.6,241.0,208.0,4.25,15.0,Festive Peak,4960.17
+PRD-1312,NightRenew Retinol Elixir Max,Beauty & Personal Care,17.06,35.68,39.5,194.7,170.0,143.8,4.69,0.0,Festive Peak,4836.4
+PRD-1313,StrideMax Carbon Running Shoes Max,Sports & Fitness,53.76,128.53,121.13,113.5,148.0,116.4,4.95,10.0,Holiday Season,13969.09
+PRD-1314,FlexGrip Adjustable Dumbbells Max,Sports & Fitness,83.47,182.8,142.85,15.4,43.0,34.1,3.85,0.0,Regular,5859.59
+PRD-1315,AeroMat Alignment Yoga Mat Max,Sports & Fitness,20.85,51.1,47.29,87.7,66.0,97.3,4.59,0.0,Festive Peak,4632.67
+PRD-1316,HydraFlask Insulated 32oz Max,Sports & Fitness,12.97,35.76,33.29,185.3,211.0,183.6,4.63,10.0,Black Friday,6973.78
+PRD-1317,PulseBand Smart Fitness Tracker Max,Sports & Fitness,30.56,55.68,58.57,109.6,99.0,89.7,4.0,10.0,Holiday Season,5219.49
+PRD-1318,Velocity Weighted Jump Rope Max,Sports & Fitness,9.63,24.54,22.12,115.8,75.0,135.9,4.03,12.0,Black Friday,3155.74
+PRD-1319,Chronos Minimalist Steel Watch Max,Accessories,42.83,92.82,98.19,102.8,102.0,92.1,4.18,10.0,Festive Peak,8650.63
+PRD-1320,Nomad RFID Leather Wallet Max,Accessories,14.2,38.19,34.07,127.3,116.0,208.4,4.24,0.0,Summer Sale,8354.53
+PRD-1321,TechSling Modular Crossbody Max,Accessories,22.27,37.56,49.08,287.1,322.0,109.8,4.52,10.0,Holiday Season,4156.9
+PRD-1322,PolarShade Polarized Sunglasses Max,Accessories,20.39,61.86,49.44,69.8,493.0,164.9,4.55,5.0,Regular,9527.14
+PRD-1323,MagMount Aluminum Laptop Stand Max,Accessories,20.22,32.62,39.91,253.9,216.0,184.0,4.21,12.0,Regular,6319.7
+PRD-1324,TravelCube Compression 6-Pack Max,Accessories,13.2,29.83,29.16,102.9,101.0,156.9,3.64,12.0,Regular,4548.96
+PRD-1325,AeroSound ANC Wireless Headphones Core,Electronics,71.46,119.84,151.73,149.9,111.0,96.5,4.93,20.0,Regular,11610.97
+PRD-1326,UltraView 27in 4K IPS Monitor Core,Electronics,222.04,496.82,418.47,22.4,15.0,34.8,4.03,12.0,Holiday Season,17439.26
+PRD-1327,HyperCharge 100W GaN Station Core,Electronics,22.79,45.08,42.13,77.4,322.0,112.8,4.4,0.0,Regular,5212.51
+PRD-1328,Lumina RGB Mechanical Keyboard Core,Electronics,41.87,97.75,87.29,65.1,221.0,119.3,4.11,0.0,Regular,12375.95
+PRD-1329,StudioMic USB-C Condenser Core,Electronics,32.18,68.03,68.4,61.6,155.0,87.5,4.08,0.0,Regular,5787.0
+PRD-1330,PulseTab Pro 11in Tablet Core,Electronics,280.49,442.23,445.57,41.6,80.0,39.0,4.53,10.0,Back to School,18234.65
+PRD-1331,Merino Wool Crewneck Sweater Core,Fashion & Apparel,33.02,82.35,73.09,86.7,225.0,122.0,3.77,12.0,Festive Peak,9636.9
+PRD-1332,Nordic Trail Waterproof Jacket Core,Fashion & Apparel,61.08,113.67,137.42,132.5,203.0,66.3,4.19,15.0,Festive Peak,7445.61
+PRD-1333,UrbanSlim Selvedge Denim Core,Fashion & Apparel,24.37,65.56,57.84,90.9,156.0,131.5,3.97,10.0,Black Friday,8871.3
+PRD-1334,CloudKnit Performance Hoodie Core,Fashion & Apparel,30.43,82.55,71.61,88.6,192.0,153.1,3.86,0.0,Back to School,13289.96
+PRD-1335,Classic Leather Chelsea Boots Core,Fashion & Apparel,60.11,123.96,125.87,82.1,54.0,66.9,4.72,0.0,Black Friday,8262.13
+PRD-1336,Linen Breeze Tailored Blazer Core,Fashion & Apparel,51.83,108.31,123.26,80.0,93.0,87.4,4.02,0.0,Regular,9977.71
+PRD-1337,BaristaPro Espresso Machine Core,Home & Kitchen,157.11,281.21,278.52,79.0,77.0,67.4,4.95,0.0,Black Friday,19004.57
+PRD-1338,PureAir HEPA Smart Purifier Core,Home & Kitchen,86.71,203.05,163.56,41.6,193.0,66.6,3.55,10.0,Festive Peak,12925.71
+PRD-1339,NordicCast Dutch Oven 5QT Core,Home & Kitchen,46.88,107.53,106.35,69.5,87.0,62.8,4.58,5.0,Festive Peak,6584.9
+PRD-1340,Precision Brew Pour-Over Kettle Core,Home & Kitchen,31.33,69.14,60.25,92.0,187.0,99.3,4.71,15.0,Black Friday,7264.63
+PRD-1341,ChefEdge Damascus Knife Set Core,Home & Kitchen,56.42,130.28,111.8,53.8,42.0,79.3,4.48,20.0,Regular,11051.03
+PRD-1342,SilentSpin Countertop Blender Core,Home & Kitchen,48.46,73.05,88.27,71.8,21.0,50.2,4.32,5.0,Holiday Season,3536.95
+PRD-1343,HydraGlow Vitamin C Serum Core,Beauty & Personal Care,10.54,26.96,28.98,176.1,200.0,173.4,3.77,20.0,Back to School,4557.44
+PRD-1344,Peptide Barrier Repair Cream Core,Beauty & Personal Care,14.72,35.37,35.57,161.7,328.0,179.4,4.03,15.0,Back to School,6472.17
+PRD-1345,Botanical Scalp Revival Oil Core,Beauty & Personal Care,8.76,26.02,24.29,143.0,211.0,185.2,4.52,12.0,Regular,4842.1
+PRD-1346,SilkTouch Ionic Hair Dryer Core,Beauty & Personal Care,39.11,74.84,87.86,99.4,94.0,71.1,4.58,15.0,Regular,5588.7
+PRD-1347,Mineral Sheer SPF 50 Fluid Core,Beauty & Personal Care,8.66,17.53,20.25,189.3,472.0,161.2,4.58,0.0,Regular,2712.17
+PRD-1348,NightRenew Retinol Elixir Core,Beauty & Personal Care,18.28,43.85,49.55,116.5,128.0,117.6,4.55,0.0,Regular,5055.64
+PRD-1349,StrideMax Carbon Running Shoes Core,Sports & Fitness,52.68,127.36,108.75,45.3,35.0,76.6,4.3,5.0,Back to School,9306.43
+PRD-1350,FlexGrip Adjustable Dumbbells Core,Sports & Fitness,88.49,120.35,148.73,113.1,40.0,53.5,4.95,25.0,Back to School,6529.11
+PRD-1351,AeroMat Alignment Yoga Mat Core,Sports & Fitness,18.44,42.96,43.83,105.0,360.0,126.1,4.04,0.0,Regular,5473.42
+PRD-1352,HydraFlask Insulated 32oz Core,Sports & Fitness,10.33,21.2,22.74,295.5,424.0,230.1,4.44,10.0,Festive Peak,5214.29
+PRD-1353,PulseBand Smart Fitness Tracker Core,Sports & Fitness,40.67,101.96,89.46,103.7,151.0,123.9,4.58,25.0,Summer Sale,12511.45
+PRD-1354,Velocity Weighted Jump Rope Core,Sports & Fitness,12.23,27.68,31.12,342.3,255.0,209.4,4.92,15.0,Holiday Season,5860.42
+PRD-1355,Chronos Minimalist Steel Watch Core,Accessories,52.72,129.63,114.02,38.1,196.0,63.6,4.41,10.0,Regular,7771.39
+PRD-1356,Nomad RFID Leather Wallet Core,Accessories,13.88,34.78,37.76,148.1,289.0,153.4,4.17,0.0,Back to School,5308.81
+PRD-1357,TechSling Modular Crossbody Core,Accessories,20.44,54.01,43.47,51.4,115.0,90.0,4.52,30.0,Regular,5058.27
+PRD-1358,PolarShade Polarized Sunglasses Core,Accessories,18.14,49.11,45.14,171.6,311.0,171.9,4.16,30.0,Festive Peak,8431.73
+PRD-1359,MagMount Aluminum Laptop Stand Core,Accessories,15.17,44.47,35.29,66.4,138.0,112.3,3.84,20.0,Holiday Season,5315.75
+PRD-1360,TravelCube Compression 6-Pack Core,Accessories,12.46,26.77,30.59,208.6,342.0,176.1,4.51,0.0,Regular,4812.48
+PRD-1361,AeroSound ANC Wireless Headphones 2026 Edition,Electronics,66.72,96.5,125.63,77.0,31.0,50.6,4.04,5.0,Regular,4971.49
+PRD-1362,UltraView 27in 4K IPS Monitor 2026 Edition,Electronics,216.72,313.73,377.29,66.4,58.0,42.3,4.82,0.0,Summer Sale,12861.72
+PRD-1363,HyperCharge 100W GaN Station 2026 Edition,Electronics,27.02,65.26,60.07,87.8,142.0,127.5,4.16,0.0,Festive Peak,8828.08
+PRD-1364,Lumina RGB Mechanical Keyboard 2026 Edition,Electronics,44.08,85.68,87.86,80.7,53.0,95.7,3.72,5.0,Summer Sale,8538.25
+PRD-1365,StudioMic USB-C Condenser 2026 Edition,Electronics,40.74,92.07,83.75,58.3,74.0,59.6,4.25,15.0,Festive Peak,5316.59
+PRD-1366,PulseTab Pro 11in Tablet 2026 Edition,Electronics,233.5,337.07,385.51,49.1,35.0,27.9,4.48,10.0,Festive Peak,8783.11
+PRD-1367,Merino Wool Crewneck Sweater 2026 Edition,Fashion & Apparel,30.62,70.54,75.97,130.3,135.0,106.5,4.49,5.0,Back to School,7103.93
+PRD-1368,Nordic Trail Waterproof Jacket 2026 Edition,Fashion & Apparel,63.7,104.11,136.81,164.4,258.0,89.9,4.95,0.0,Summer Sale,9638.44
+PRD-1369,UrbanSlim Selvedge Denim 2026 Edition,Fashion & Apparel,33.97,88.5,69.51,41.2,159.0,83.9,3.94,25.0,Regular,7449.23
+PRD-1370,CloudKnit Performance Hoodie 2026 Edition,Fashion & Apparel,27.32,54.13,55.92,139.0,307.0,163.5,4.28,0.0,Regular,8887.85
+PRD-1371,Classic Leather Chelsea Boots 2026 Edition,Fashion & Apparel,69.22,164.73,157.72,78.5,107.0,87.7,4.88,10.0,Summer Sale,14052.24
+PRD-1372,Linen Breeze Tailored Blazer 2026 Edition,Fashion & Apparel,49.21,111.72,113.55,76.8,103.0,88.2,3.91,20.0,Regular,9936.55
+PRD-1373,BaristaPro Espresso Machine 2026 Edition,Home & Kitchen,185.09,372.8,302.31,21.3,30.0,32.1,4.26,12.0,Back to School,11703.33
+PRD-1374,PureAir HEPA Smart Purifier 2026 Edition,Home & Kitchen,78.72,107.19,134.33,74.2,157.0,54.7,4.53,0.0,Back to School,5625.05
+PRD-1375,NordicCast Dutch Oven 5QT 2026 Edition,Home & Kitchen,47.79,93.33,95.12,72.9,60.0,54.6,3.88,25.0,Festive Peak,5414.65
+PRD-1376,Precision Brew Pour-Over Kettle 2026 Edition,Home & Kitchen,27.29,44.07,53.26,77.9,96.0,69.1,3.95,5.0,Regular,2899.5
+PRD-1377,ChefEdge Damascus Knife Set 2026 Edition,Home & Kitchen,51.55,94.8,113.48,55.2,35.0,48.3,4.14,0.0,Regular,4574.66
+PRD-1378,SilentSpin Countertop Blender 2026 Edition,Home & Kitchen,42.62,85.61,80.59,47.4,65.0,60.7,3.81,10.0,Regular,5553.33
+PRD-1379,HydraGlow Vitamin C Serum 2026 Edition,Beauty & Personal Care,13.49,28.17,35.13,150.7,139.0,112.0,4.56,5.0,Regular,3013.85
+PRD-1380,Peptide Barrier Repair Cream 2026 Edition,Beauty & Personal Care,13.46,32.9,37.16,123.7,57.0,103.1,4.15,0.0,Summer Sale,3445.28
+PRD-1381,Botanical Scalp Revival Oil 2026 Edition,Beauty & Personal Care,8.99,19.36,24.74,186.1,75.0,135.9,3.92,12.0,Regular,2528.51
+PRD-1382,SilkTouch Ionic Hair Dryer 2026 Edition,Beauty & Personal Care,43.56,117.08,99.71,71.6,234.0,77.4,4.72,12.0,Festive Peak,9075.79
+PRD-1383,Mineral Sheer SPF 50 Fluid 2026 Edition,Beauty & Personal Care,10.05,20.51,24.87,275.0,299.0,153.6,4.39,5.0,Black Friday,3262.14
+PRD-1384,NightRenew Retinol Elixir 2026 Edition,Beauty & Personal Care,18.47,42.8,47.82,162.7,426.0,146.0,4.17,5.0,Summer Sale,6396.68
+PRD-1385,StrideMax Carbon Running Shoes 2026 Edition,Sports & Fitness,55.58,154.13,128.25,75.3,345.0,115.3,4.51,25.0,Summer Sale,16929.14
+PRD-1386,FlexGrip Adjustable Dumbbells 2026 Edition,Sports & Fitness,77.47,136.14,150.22,75.3,110.0,53.9,4.93,25.0,Regular,7255.41
+PRD-1387,AeroMat Alignment Yoga Mat 2026 Edition,Sports & Fitness,15.3,36.86,33.58,78.5,134.0,117.7,3.83,0.0,Summer Sale,4222.81
+PRD-1388,HydraFlask Insulated 32oz 2026 Edition,Sports & Fitness,13.85,36.22,33.51,141.6,413.0,217.8,4.54,0.0,Regular,7542.43
+PRD-1389,PulseBand Smart Fitness Tracker 2026 Edition,Sports & Fitness,34.2,77.2,71.26,104.5,152.0,128.3,4.83,25.0,Regular,10469.71
+PRD-1390,Velocity Weighted Jump Rope 2026 Edition,Sports & Fitness,11.9,35.56,28.77,123.9,209.0,182.6,4.28,5.0,Black Friday,6736.75
+PRD-1391,Chronos Minimalist Steel Watch 2026 Edition,Accessories,46.82,107.97,116.68,154.6,121.0,103.8,3.97,25.0,Black Friday,10662.15
+PRD-1392,Nomad RFID Leather Wallet 2026 Edition,Accessories,15.04,49.57,40.22,104.2,214.0,171.7,4.95,12.0,Summer Sale,7939.66
+PRD-1393,TechSling Modular Crossbody 2026 Edition,Accessories,24.88,68.76,58.58,59.4,137.0,116.7,4.26,10.0,Regular,7497.69
+PRD-1394,PolarShade Polarized Sunglasses 2026 Edition,Accessories,18.77,39.25,44.1,198.3,79.0,147.2,4.18,10.0,Summer Sale,6107.37
+PRD-1395,MagMount Aluminum Laptop Stand 2026 Edition,Accessories,17.38,36.64,35.49,159.8,201.0,165.8,4.47,20.0,Summer Sale,5993.4
+PRD-1396,TravelCube Compression 6-Pack 2026 Edition,Accessories,12.95,37.98,33.68,106.7,285.0,158.2,3.38,5.0,Black Friday,6417.13
+PRD-1397,AeroSound ANC Wireless Headphones Prime,Electronics,77.9,134.82,163.17,140.8,69.0,98.3,4.03,10.0,Holiday Season,12454.27
+PRD-1398,UltraView 27in 4K IPS Monitor Prime,Electronics,169.16,319.54,305.13,33.0,88.0,32.1,4.61,5.0,Back to School,9790.54
+PRD-1399,HyperCharge 100W GaN Station Prime,Electronics,21.83,39.89,48.94,188.6,60.0,99.3,4.78,15.0,Festive Peak,3796.09
+PRD-1400,Lumina RGB Mechanical Keyboard Prime,Electronics,42.3,66.34,81.0,95.3,172.0,58.2,4.07,0.0,Festive Peak,3960.73
+PRD-1401,StudioMic USB-C Condenser Prime,Electronics,32.1,51.51,61.36,89.9,67.0,56.1,4.24,20.0,Back to School,3082.36
+PRD-1402,PulseTab Pro 11in Tablet Prime,Electronics,261.36,356.33,448.26,93.9,76.0,41.9,4.43,10.0,Black Friday,15521.79
+PRD-1403,Merino Wool Crewneck Sweater Prime,Fashion & Apparel,32.06,81.7,72.09,52.8,151.0,82.4,4.28,20.0,Regular,6402.05
+PRD-1404,Nordic Trail Waterproof Jacket Prime,Fashion & Apparel,55.1,104.12,130.68,134.1,179.0,61.6,4.48,10.0,Holiday Season,6761.9
+PRD-1405,UrbanSlim Selvedge Denim Prime,Fashion & Apparel,32.42,79.69,77.66,159.8,424.0,144.8,4.5,20.0,Black Friday,12034.94
+PRD-1406,CloudKnit Performance Hoodie Prime,Fashion & Apparel,23.71,43.97,45.31,79.3,93.0,77.4,3.56,5.0,Festive Peak,3458.32
+PRD-1407,Classic Leather Chelsea Boots Prime,Fashion & Apparel,70.98,168.22,136.42,23.1,21.0,43.7,4.06,30.0,Back to School,7443.73
+PRD-1408,Linen Breeze Tailored Blazer Prime,Fashion & Apparel,46.9,109.77,102.93,71.0,229.0,81.3,4.43,15.0,Summer Sale,8737.26
+PRD-1409,BaristaPro Espresso Machine Prime,Home & Kitchen,145.65,247.2,263.26,68.1,82.0,60.7,4.2,12.0,Back to School,13961.12
+PRD-1410,PureAir HEPA Smart Purifier Prime,Home & Kitchen,90.31,219.06,181.96,50.3,55.0,76.6,4.18,20.0,Back to School,16078.88
+PRD-1411,NordicCast Dutch Oven 5QT Prime,Home & Kitchen,36.12,95.53,79.82,46.8,59.0,58.4,4.65,0.0,Holiday Season,5243.34
+PRD-1412,Precision Brew Pour-Over Kettle Prime,Home & Kitchen,23.76,57.45,48.6,53.2,166.0,82.9,4.33,0.0,Back to School,5062.41
+PRD-1413,ChefEdge Damascus Knife Set Prime,Home & Kitchen,66.02,157.35,131.92,30.6,117.0,41.0,4.09,0.0,Festive Peak,6859.77
+PRD-1414,SilentSpin Countertop Blender Prime,Home & Kitchen,49.26,88.47,99.83,125.5,61.0,94.7,4.19,12.0,Holiday Season,8349.18
+PRD-1415,HydraGlow Vitamin C Serum Prime,Beauty & Personal Care,10.23,24.24,26.7,190.9,100.0,175.8,4.74,10.0,Regular,4079.57
+PRD-1416,Peptide Barrier Repair Cream Prime,Beauty & Personal Care,11.88,28.21,30.45,256.9,219.0,181.6,3.97,10.0,Black Friday,4874.96
+PRD-1417,Botanical Scalp Revival Oil Prime,Beauty & Personal Care,10.38,27.86,24.11,91.4,165.0,141.2,4.47,12.0,Regular,3744.94
+PRD-1418,SilkTouch Ionic Hair Dryer Prime,Beauty & Personal Care,51.12,87.09,113.09,156.6,125.0,98.8,4.16,10.0,Back to School,9056.26
+PRD-1419,Mineral Sheer SPF 50 Fluid Prime,Beauty & Personal Care,9.18,23.05,20.11,151.6,95.0,174.5,4.44,5.0,Black Friday,4028.23
+PRD-1420,NightRenew Retinol Elixir Prime,Beauty & Personal Care,14.42,33.84,38.51,110.3,95.0,89.8,4.06,10.0,Regular,2838.81
+PRD-1421,StrideMax Carbon Running Shoes Prime,Sports & Fitness,64.21,141.36,148.26,109.1,90.0,77.8,4.95,12.0,Black Friday,10290.89
+PRD-1422,FlexGrip Adjustable Dumbbells Prime,Sports & Fitness,100.19,163.03,199.54,87.1,32.0,60.1,4.72,10.0,Summer Sale,10267.57
+PRD-1423,AeroMat Alignment Yoga Mat Prime,Sports & Fitness,19.12,46.07,44.53,65.3,169.0,86.0,3.91,0.0,Back to School,3914.74
+PRD-1424,HydraFlask Insulated 32oz Prime,Sports & Fitness,14.03,26.05,31.06,241.9,409.0,140.4,4.19,12.0,Holiday Season,3544.06
+PRD-1425,PulseBand Smart Fitness Tracker Prime,Sports & Fitness,30.74,68.94,62.65,103.0,179.0,143.5,3.91,5.0,Black Friday,10295.11
+PRD-1426,Velocity Weighted Jump Rope Prime,Sports & Fitness,12.47,31.58,27.14,101.4,447.0,151.4,4.07,5.0,Back to School,5113.3
+PRD-1427,Chronos Minimalist Steel Watch Prime,Accessories,41.95,93.89,93.05,64.0,71.0,50.9,3.99,20.0,Black Friday,4752.5
+PRD-1428,Nomad RFID Leather Wallet Prime,Accessories,14.63,30.7,35.8,243.6,481.0,163.0,4.29,5.0,Back to School,4739.29
+PRD-1429,TechSling Modular Crossbody Prime,Accessories,20.73,41.89,45.77,130.5,237.0,119.7,4.26,5.0,Regular,5178.04
+PRD-1430,PolarShade Polarized Sunglasses Prime,Accessories,20.64,45.5,51.59,187.3,198.0,160.4,4.58,15.0,Regular,7301.43
+PRD-1431,MagMount Aluminum Laptop Stand Prime,Accessories,18.66,37.04,44.44,256.9,242.0,214.5,4.95,0.0,Regular,7694.67
+PRD-1432,TravelCube Compression 6-Pack Prime,Accessories,12.03,26.97,29.72,191.9,209.0,181.1,3.93,15.0,Regular,5052.55
+PRD-1433,AeroSound ANC Wireless Headphones Select,Electronics,73.86,146.9,130.47,71.9,65.0,106.8,4.95,5.0,Regular,16249.07
+PRD-1434,UltraView 27in 4K IPS Monitor Select,Electronics,200.51,320.98,349.73,64.9,73.0,56.0,4.32,0.0,Summer Sale,18783.61
+PRD-1435,HyperCharge 100W GaN Station Select,Electronics,24.15,50.56,45.45,136.1,257.0,142.5,4.41,20.0,Holiday Season,7621.12
+PRD-1436,Lumina RGB Mechanical Keyboard Select,Electronics,50.18,92.87,91.2,71.1,139.0,116.7,3.94,0.0,Regular,10355.14
+PRD-1437,StudioMic USB-C Condenser Select,Electronics,37.05,94.03,75.83,36.9,190.0,60.4,3.55,12.0,Festive Peak,5366.44
+PRD-1438,PulseTab Pro 11in Tablet Select,Electronics,272.11,464.74,418.27,19.1,30.0,28.3,3.99,5.0,Regular,13053.81
+PRD-1439,Merino Wool Crewneck Sweater Select,Fashion & Apparel,29.22,79.0,72.34,86.4,159.0,135.2,4.22,0.0,Back to School,10329.43
+PRD-1440,Nordic Trail Waterproof Jacket Select,Fashion & Apparel,53.57,101.52,112.67,76.9,43.0,84.1,4.39,0.0,Regular,8204.26
+PRD-1441,UrbanSlim Selvedge Denim Select,Fashion & Apparel,24.37,43.37,55.58,247.9,122.0,94.2,4.43,30.0,Holiday Season,4282.45
+PRD-1442,CloudKnit Performance Hoodie Select,Fashion & Apparel,22.96,43.79,44.83,149.1,84.0,145.7,4.77,20.0,Regular,6546.46
+PRD-1443,Classic Leather Chelsea Boots Select,Fashion & Apparel,61.67,123.42,116.3,67.0,107.0,85.3,4.49,20.0,Regular,10242.5
+PRD-1444,Linen Breeze Tailored Blazer Select,Fashion & Apparel,44.91,86.42,103.62,81.2,229.0,80.3,3.21,0.0,Regular,6498.99
+PRD-1445,BaristaPro Espresso Machine Select,Home & Kitchen,179.95,337.56,358.77,81.3,78.0,59.3,4.43,10.0,Black Friday,20653.5
+PRD-1446,PureAir HEPA Smart Purifier Select,Home & Kitchen,76.13,144.6,149.36,124.0,114.0,100.9,4.78,10.0,Black Friday,14268.05
+PRD-1447,NordicCast Dutch Oven 5QT Select,Home & Kitchen,39.52,73.29,74.6,84.5,128.0,67.6,4.21,5.0,Black Friday,5000.83
+PRD-1448,Precision Brew Pour-Over Kettle Select,Home & Kitchen,26.8,57.14,55.83,73.9,173.0,85.3,4.3,10.0,Back to School,4580.73
+PRD-1449,ChefEdge Damascus Knife Set Select,Home & Kitchen,64.58,130.22,121.17,52.1,78.0,55.1,4.17,5.0,Holiday Season,7422.18
+PRD-1450,SilentSpin Countertop Blender Select,Home & Kitchen,41.99,80.29,73.53,65.5,53.0,69.4,4.62,5.0,Black Friday,5210.5
+PRD-1451,HydraGlow Vitamin C Serum Select,Beauty & Personal Care,12.07,28.44,34.79,235.2,434.0,150.8,3.9,10.0,Summer Sale,4237.79
+PRD-1452,Peptide Barrier Repair Cream Select,Beauty & Personal Care,12.07,34.62,33.91,134.2,162.0,135.4,4.3,25.0,Summer Sale,4791.77
+PRD-1453,Botanical Scalp Revival Oil Select,Beauty & Personal Care,9.13,26.21,23.94,74.7,54.0,91.5,4.37,0.0,Summer Sale,2257.84
+PRD-1454,SilkTouch Ionic Hair Dryer Select,Beauty & Personal Care,48.89,124.85,97.63,66.5,118.0,100.0,4.64,12.0,Holiday Season,12921.27
+PRD-1455,Mineral Sheer SPF 50 Fluid Select,Beauty & Personal Care,10.19,19.13,24.89,230.0,151.0,128.5,4.42,25.0,Regular,2576.13
+PRD-1456,NightRenew Retinol Elixir Select,Beauty & Personal Care,15.82,30.05,38.33,227.4,137.0,115.4,4.06,20.0,Festive Peak,3436.82
+PRD-1457,StrideMax Carbon Running Shoes Select,Sports & Fitness,56.89,130.1,127.05,54.2,103.0,74.6,4.45,10.0,Regular,9776.64
+PRD-1458,FlexGrip Adjustable Dumbbells Select,Sports & Fitness,82.14,174.45,154.92,37.1,104.0,52.8,4.47,10.0,Regular,9738.34
+PRD-1459,AeroMat Alignment Yoga Mat Select,Sports & Fitness,16.95,45.42,39.67,64.1,61.0,87.9,4.63,20.0,Regular,4204.22
+PRD-1460,HydraFlask Insulated 32oz Select,Sports & Fitness,11.2,25.48,26.4,116.3,226.0,124.3,3.94,0.0,Festive Peak,3034.89
+PRD-1461,PulseBand Smart Fitness Tracker Select,Sports & Fitness,40.1,60.05,74.59,139.7,94.0,71.7,4.64,10.0,Festive Peak,4538.39
+PRD-1462,Velocity Weighted Jump Rope Select,Sports & Fitness,12.14,23.71,28.92,252.0,191.0,162.0,3.94,5.0,Summer Sale,3703.65
+PRD-1463,Chronos Minimalist Steel Watch Select,Accessories,46.74,112.96,107.76,61.2,55.0,71.7,3.96,15.0,Summer Sale,8215.64
+PRD-1464,Nomad RFID Leather Wallet Select,Accessories,16.99,37.5,45.91,284.3,161.0,134.1,4.9,10.0,Holiday Season,4987.99
+PRD-1465,TechSling Modular Crossbody Select,Accessories,23.66,46.24,52.85,207.5,163.0,128.4,4.29,20.0,Black Friday,6251.73
+PRD-1466,PolarShade Polarized Sunglasses Select,Accessories,19.66,42.26,51.33,176.9,156.0,139.2,4.53,0.0,Regular,6245.93
+PRD-1467,MagMount Aluminum Laptop Stand Select,Accessories,19.55,50.25,45.38,75.9,131.0,108.3,4.16,10.0,Summer Sale,5422.56
+PRD-1468,TravelCube Compression 6-Pack Select,Accessories,11.88,31.45,27.77,132.7,242.0,198.1,4.12,15.0,Back to School,6344.53
+PRD-1469,AeroSound ANC Wireless Headphones Air,Electronics,65.53,149.36,137.22,65.8,275.0,89.3,4.53,20.0,Regular,13899.29
+PRD-1470,UltraView 27in 4K IPS Monitor Air,Electronics,215.72,428.94,383.19,31.8,70.0,56.8,3.64,15.0,Regular,23465.64
+PRD-1471,HyperCharge 100W GaN Station Air,Electronics,22.14,50.67,44.78,73.9,117.0,101.9,4.47,0.0,Summer Sale,5069.63
+PRD-1472,Lumina RGB Mechanical Keyboard Air,Electronics,37.43,81.02,74.61,76.0,99.0,93.0,4.2,5.0,Black Friday,7498.05
+PRD-1473,StudioMic USB-C Condenser Air,Electronics,42.41,114.19,92.57,28.0,77.0,60.8,3.75,5.0,Regular,6641.09
+PRD-1474,PulseTab Pro 11in Tablet Air,Electronics,210.01,360.38,299.18,21.5,26.0,32.0,4.38,5.0,Back to School,11485.58
+PRD-1475,Merino Wool Crewneck Sweater Air,Fashion & Apparel,33.57,77.71,70.34,61.9,201.0,103.6,4.42,0.0,Regular,8278.3
+PRD-1476,Nordic Trail Waterproof Jacket Air,Fashion & Apparel,49.67,95.06,109.74,75.5,90.0,70.9,3.92,0.0,Regular,6834.91
+PRD-1477,UrbanSlim Selvedge Denim Air,Fashion & Apparel,33.43,100.85,82.86,62.4,140.0,113.4,4.33,12.0,Back to School,10676.72
+PRD-1478,CloudKnit Performance Hoodie Air,Fashion & Apparel,29.37,58.05,56.2,91.4,291.0,97.9,3.93,0.0,Holiday Season,5892.34
+PRD-1479,Classic Leather Chelsea Boots Air,Fashion & Apparel,55.26,106.89,110.55,77.2,51.0,78.5,3.85,30.0,Regular,8068.43
+PRD-1480,Linen Breeze Tailored Blazer Air,Fashion & Apparel,49.44,118.6,100.11,45.0,58.0,73.7,4.18,12.0,Back to School,8335.3
+PRD-1481,BaristaPro Espresso Machine Air,Home & Kitchen,155.55,315.38,254.46,22.1,48.0,41.3,4.26,12.0,Regular,12740.08
+PRD-1482,PureAir HEPA Smart Purifier Air,Home & Kitchen,78.93,145.36,165.91,96.4,47.0,87.5,4.95,0.0,Regular,12863.86
+PRD-1483,NordicCast Dutch Oven 5QT Air,Home & Kitchen,36.02,80.92,82.99,92.4,74.0,71.4,4.37,10.0,Holiday Season,5651.23
+PRD-1484,Precision Brew Pour-Over Kettle Air,Home & Kitchen,32.99,76.26,68.18,96.4,137.0,109.3,4.37,20.0,Black Friday,7778.36
+PRD-1485,ChefEdge Damascus Knife Set Air,Home & Kitchen,65.0,108.06,127.78,83.2,100.0,48.2,4.46,10.0,Black Friday,5526.45
+PRD-1486,SilentSpin Countertop Blender Air,Home & Kitchen,56.59,128.74,111.11,52.5,92.0,70.6,4.6,10.0,Back to School,9158.14
+PRD-1487,HydraGlow Vitamin C Serum Air,Beauty & Personal Care,9.82,22.36,25.67,172.0,139.0,120.9,4.47,30.0,Regular,2845.06
+PRD-1488,Peptide Barrier Repair Cream Air,Beauty & Personal Care,12.02,24.0,27.33,150.9,354.0,120.7,4.14,12.0,Back to School,2828.33
+PRD-1489,Botanical Scalp Revival Oil Air,Beauty & Personal Care,11.45,34.91,28.5,82.8,158.0,142.5,4.26,12.0,Regular,4629.04
+PRD-1490,SilkTouch Ionic Hair Dryer Air,Beauty & Personal Care,47.86,90.79,99.02,61.6,118.0,67.4,3.73,25.0,Regular,6319.28
+PRD-1491,Mineral Sheer SPF 50 Fluid Air,Beauty & Personal Care,10.39,21.63,23.19,148.8,74.0,106.5,3.94,12.0,Black Friday,2204.3
+PRD-1492,NightRenew Retinol Elixir Air,Beauty & Personal Care,16.18,46.69,42.36,73.7,237.0,84.0,4.35,0.0,Festive Peak,3659.86
+PRD-1493,StrideMax Carbon Running Shoes Air,Sports & Fitness,64.08,150.26,139.6,87.8,347.0,116.5,4.08,0.0,Festive Peak,17124.21
+PRD-1494,FlexGrip Adjustable Dumbbells Air,Sports & Fitness,90.16,131.12,154.35,42.6,22.0,34.6,4.07,10.0,Regular,4809.79
+PRD-1495,AeroMat Alignment Yoga Mat Air,Sports & Fitness,15.57,30.65,34.54,232.9,166.0,138.4,4.95,25.0,Summer Sale,4118.94
+PRD-1496,HydraFlask Insulated 32oz Air,Sports & Fitness,10.5,20.71,25.53,207.8,61.0,125.2,4.0,10.0,Summer Sale,2481.44
+PRD-1497,PulseBand Smart Fitness Tracker Air,Sports & Fitness,40.04,87.08,89.67,85.2,55.0,82.7,4.25,15.0,Back to School,7266.88
+PRD-1498,Velocity Weighted Jump Rope Air,Sports & Fitness,10.34,20.29,22.65,151.0,65.0,112.1,3.81,12.0,Summer Sale,2377.0
+PRD-1499,Chronos Minimalist Steel Watch Air,Accessories,38.75,98.81,83.87,49.1,94.0,77.8,4.32,20.0,Back to School,7849.71
+PRD-1500,Nomad RFID Leather Wallet Air,Accessories,13.39,34.73,36.5,254.0,238.0,209.7,4.15,5.0,Black Friday,7748.17
+PRD-1501,TechSling Modular Crossbody Air,Accessories,24.65,57.51,60.0,111.5,191.0,97.4,4.34,12.0,Festive Peak,5446.72
+PRD-1502,PolarShade Polarized Sunglasses Air,Accessories,18.4,33.55,40.99,259.7,192.0,152.8,4.38,12.0,Regular,5089.38
+PRD-1503,MagMount Aluminum Laptop Stand Air,Accessories,18.68,46.25,43.49,63.0,107.0,99.1,3.98,5.0,Regular,4728.37
+PRD-1504,TravelCube Compression 6-Pack Air,Accessories,10.97,33.95,26.54,64.5,189.0,157.9,4.46,0.0,Regular,5245.85
+PRD-1505,AeroSound ANC Wireless Headphones Ultra,Electronics,65.1,98.63,126.32,87.2,119.0,56.6,4.44,10.0,Regular,5223.85
+PRD-1506,UltraView 27in 4K IPS Monitor Ultra,Electronics,173.51,377.26,304.48,27.2,72.0,50.4,3.89,5.0,Festive Peak,18111.04
+PRD-1507,HyperCharge 100W GaN Station Ultra,Electronics,26.49,64.08,57.93,56.3,243.0,80.3,4.16,5.0,Regular,5000.19
+PRD-1508,Lumina RGB Mechanical Keyboard Ultra,Electronics,47.78,108.45,98.02,107.0,196.0,102.2,4.68,25.0,Festive Peak,11711.03
+PRD-1509,StudioMic USB-C Condenser Ultra,Electronics,39.62,73.33,77.26,51.9,159.0,53.4,4.09,12.0,Regular,4163.52
+PRD-1510,PulseTab Pro 11in Tablet Ultra,Electronics,265.58,426.09,461.06,51.8,95.0,43.6,4.37,30.0,Regular,19050.33
+PRD-1511,Merino Wool Crewneck Sweater Ultra,Fashion & Apparel,34.73,86.63,72.73,71.4,90.0,84.2,4.6,15.0,Black Friday,6871.47
+PRD-1512,Nordic Trail Waterproof Jacket Ultra,Fashion & Apparel,53.72,136.5,129.73,70.8,91.0,69.1,4.28,30.0,Summer Sale,9184.13
+PRD-1513,UrbanSlim Selvedge Denim Ultra,Fashion & Apparel,31.14,71.05,63.75,61.5,221.0,116.9,3.66,10.0,Regular,7914.36
+PRD-1514,CloudKnit Performance Hoodie Ultra,Fashion & Apparel,29.07,68.45,58.86,76.0,70.0,125.6,3.98,0.0,Festive Peak,9150.92
+PRD-1515,Classic Leather Chelsea Boots Ultra,Fashion & Apparel,59.53,122.86,121.1,71.5,205.0,70.9,4.05,0.0,Holiday Season,9232.53
+PRD-1516,Linen Breeze Tailored Blazer Ultra,Fashion & Apparel,46.15,111.58,101.24,55.6,112.0,85.8,4.21,15.0,Regular,10168.59
+PRD-1517,BaristaPro Espresso Machine Ultra,Home & Kitchen,145.85,331.35,279.45,45.9,86.0,65.1,4.8,30.0,Regular,21406.6
+PRD-1518,PureAir HEPA Smart Purifier Ultra,Home & Kitchen,80.75,137.19,161.25,99.8,97.0,80.4,4.51,10.0,Regular,10356.08
+PRD-1519,NordicCast Dutch Oven 5QT Ultra,Home & Kitchen,36.86,80.05,69.93,61.3,80.0,62.1,4.43,20.0,Black Friday,5063.37
+PRD-1520,Precision Brew Pour-Over Kettle Ultra,Home & Kitchen,32.51,68.87,61.76,76.8,312.0,109.5,4.31,0.0,Summer Sale,7040.75
+PRD-1521,ChefEdge Damascus Knife Set Ultra,Home & Kitchen,55.63,130.69,107.16,39.0,113.0,58.4,4.17,20.0,Regular,7806.72
+PRD-1522,SilentSpin Countertop Blender Ultra,Home & Kitchen,46.55,86.2,96.83,84.8,38.0,69.3,4.95,5.0,Regular,5979.37
+PRD-1523,HydraGlow Vitamin C Serum Ultra,Beauty & Personal Care,12.11,33.15,34.95,229.7,101.0,168.1,4.21,10.0,Black Friday,5547.62
+PRD-1524,Peptide Barrier Repair Cream Ultra,Beauty & Personal Care,12.28,29.68,34.86,147.7,157.0,132.1,3.98,0.0,Back to School,3881.99
+PRD-1525,Botanical Scalp Revival Oil Ultra,Beauty & Personal Care,9.36,23.61,25.68,228.2,179.0,153.7,4.74,5.0,Black Friday,3756.97
+PRD-1526,SilkTouch Ionic Hair Dryer Ultra,Beauty & Personal Care,48.13,74.19,97.55,137.4,104.0,78.9,3.93,12.0,Back to School,5681.53
+PRD-1527,Mineral Sheer SPF 50 Fluid Ultra,Beauty & Personal Care,9.99,25.35,25.44,99.8,232.0,125.7,4.23,0.0,Regular,3098.5
+PRD-1528,NightRenew Retinol Elixir Ultra,Beauty & Personal Care,17.09,50.7,40.78,88.8,219.0,178.0,4.95,0.0,Regular,9229.62
+PRD-1529,StrideMax Carbon Running Shoes Ultra,Sports & Fitness,50.74,99.08,118.38,134.1,39.0,81.2,4.49,10.0,Black Friday,8244.36
+PRD-1530,FlexGrip Adjustable Dumbbells Ultra,Sports & Fitness,96.42,175.9,183.23,78.0,103.0,74.4,4.25,15.0,Festive Peak,12710.67
+PRD-1531,AeroMat Alignment Yoga Mat Ultra,Sports & Fitness,18.88,48.78,41.64,100.0,436.0,153.0,4.52,0.0,Back to School,7541.15
+PRD-1532,HydraFlask Insulated 32oz Ultra,Sports & Fitness,12.25,32.35,26.37,71.7,136.0,116.1,4.15,12.0,Back to School,3718.58
+PRD-1533,PulseBand Smart Fitness Tracker Ultra,Sports & Fitness,30.82,60.0,65.99,103.0,207.0,102.9,4.13,12.0,Regular,5801.23
+PRD-1534,Velocity Weighted Jump Rope Ultra,Sports & Fitness,10.41,26.65,24.69,167.7,107.0,181.9,4.25,12.0,Festive Peak,4714.38
+PRD-1535,Chronos Minimalist Steel Watch Ultra,Accessories,40.55,72.79,91.33,143.6,47.0,92.7,3.93,15.0,Regular,6645.09
+PRD-1536,Nomad RFID Leather Wallet Ultra,Accessories,16.6,43.65,40.27,127.6,190.0,159.8,4.79,12.0,Regular,7349.66
+PRD-1537,TechSling Modular Crossbody Ultra,Accessories,22.9,45.23,49.7,173.3,186.0,94.7,4.55,25.0,Black Friday,3992.68
+PRD-1538,PolarShade Polarized Sunglasses Ultra,Accessories,16.8,42.1,37.52,149.8,327.0,175.6,4.3,20.0,Festive Peak,7774.51
+PRD-1539,MagMount Aluminum Laptop Stand Ultra,Accessories,17.97,48.66,39.56,83.3,399.0,136.0,4.54,12.0,Festive Peak,6315.09
+PRD-1540,TravelCube Compression 6-Pack Ultra,Accessories,12.78,21.15,26.56,319.9,93.0,167.7,4.09,15.0,Holiday Season,3563.95
+PRD-1541,AeroSound ANC Wireless Headphones Classic,Electronics,74.45,116.08,140.8,142.1,70.0,103.3,4.48,20.0,Regular,12425.19
+PRD-1542,UltraView 27in 4K IPS Monitor Classic,Electronics,191.28,429.43,358.92,40.8,129.0,46.8,4.54,12.0,Black Friday,20620.79
+PRD-1543,HyperCharge 100W GaN Station Classic,Electronics,21.78,62.69,49.04,44.7,53.0,80.7,3.94,0.0,Festive Peak,5271.88
+PRD-1544,Lumina RGB Mechanical Keyboard Classic,Electronics,46.69,106.76,86.71,75.0,311.0,102.1,4.49,5.0,Holiday Season,10375.09
+PRD-1545,StudioMic USB-C Condenser Classic,Electronics,39.84,101.75,82.37,61.2,265.0,91.2,4.29,15.0,Festive Peak,8717.9
+PRD-1546,PulseTab Pro 11in Tablet Classic,Electronics,279.44,631.54,500.01,29.9,35.0,47.6,4.18,10.0,Festive Peak,30522.1
+PRD-1547,Merino Wool Crewneck Sweater Classic,Fashion & Apparel,32.25,53.51,67.94,302.8,180.0,148.6,4.76,25.0,Festive Peak,7793.96
+PRD-1548,Nordic Trail Waterproof Jacket Classic,Fashion & Apparel,51.81,141.44,120.2,34.5,34.0,57.7,4.32,5.0,Back to School,8398.54
+PRD-1549,UrbanSlim Selvedge Denim Classic,Fashion & Apparel,31.5,83.41,65.28,61.0,197.0,99.4,4.73,10.0,Black Friday,8656.2
+PRD-1550,CloudKnit Performance Hoodie Classic,Fashion & Apparel,25.93,66.84,59.72,108.3,180.0,144.6,4.26,0.0,Black Friday,10216.13
+PRD-1551,Classic Leather Chelsea Boots Classic,Fashion & Apparel,60.43,133.05,123.8,60.9,154.0,76.5,4.29,12.0,Summer Sale,9554.98
+PRD-1552,Linen Breeze Tailored Blazer Classic,Fashion & Apparel,48.7,108.47,97.45,45.1,77.0,55.7,3.73,10.0,Black Friday,5915.52
+PRD-1553,BaristaPro Espresso Machine Classic,Home & Kitchen,177.64,389.12,342.87,44.7,69.0,59.8,4.87,10.0,Regular,24220.07
+PRD-1554,PureAir HEPA Smart Purifier Classic,Home & Kitchen,73.43,146.39,133.11,58.5,87.0,70.9,4.18,0.0,Black Friday,9940.86
+PRD-1555,NordicCast Dutch Oven 5QT Classic,Home & Kitchen,40.03,83.55,79.19,70.7,53.0,67.4,4.48,20.0,Holiday Season,6021.41
+PRD-1556,Precision Brew Pour-Over Kettle Classic,Home & Kitchen,23.75,35.69,45.61,191.8,140.0,111.6,4.69,12.0,Back to School,4039.68
+PRD-1557,ChefEdge Damascus Knife Set Classic,Home & Kitchen,61.46,143.18,128.99,45.3,61.0,47.1,4.73,20.0,Festive Peak,6544.96
+PRD-1558,SilentSpin Countertop Blender Classic,Home & Kitchen,43.74,77.93,77.28,77.2,88.0,69.7,4.73,0.0,Festive Peak,5221.46
+PRD-1559,HydraGlow Vitamin C Serum Classic,Beauty & Personal Care,13.41,27.76,35.5,200.7,327.0,108.0,4.27,0.0,Black Friday,3005.53
+PRD-1560,Peptide Barrier Repair Cream Classic,Beauty & Personal Care,11.89,26.51,32.3,257.3,111.0,188.2,4.95,10.0,Regular,4736.59
+PRD-1561,Botanical Scalp Revival Oil Classic,Beauty & Personal Care,9.98,29.64,27.18,143.8,119.0,204.9,4.75,5.0,Regular,5879.86
+PRD-1562,SilkTouch Ionic Hair Dryer Classic,Beauty & Personal Care,47.94,124.88,107.27,28.5,89.0,45.3,3.77,5.0,Summer Sale,5500.52
+PRD-1563,Mineral Sheer SPF 50 Fluid Classic,Beauty & Personal Care,8.53,26.6,22.45,100.8,163.0,136.0,4.33,0.0,Holiday Season,3499.86
+PRD-1564,NightRenew Retinol Elixir Classic,Beauty & Personal Care,14.74,41.15,37.38,69.4,162.0,88.8,3.82,15.0,Back to School,3417.4
+PRD-1565,StrideMax Carbon Running Shoes Classic,Sports & Fitness,48.13,101.97,107.16,97.3,55.0,90.7,4.49,5.0,Summer Sale,9431.33
+PRD-1566,FlexGrip Adjustable Dumbbells Classic,Sports & Fitness,76.17,132.35,143.76,52.8,92.0,47.9,4.37,0.0,Summer Sale,6109.38
+PRD-1567,AeroMat Alignment Yoga Mat Classic,Sports & Fitness,16.87,45.77,38.93,100.1,558.0,189.2,4.39,0.0,Back to School,8969.68
+PRD-1568,HydraFlask Insulated 32oz Classic,Sports & Fitness,10.73,27.27,26.72,180.2,231.0,203.5,4.49,20.0,Regular,5194.18
+PRD-1569,PulseBand Smart Fitness Tracker Classic,Sports & Fitness,41.87,69.45,85.08,211.2,138.0,110.4,3.8,30.0,Holiday Season,8006.41
+PRD-1570,Velocity Weighted Jump Rope Classic,Sports & Fitness,12.3,22.95,27.93,187.7,284.0,149.5,4.15,0.0,Regular,3601.14
+PRD-1571,Chronos Minimalist Steel Watch Classic,Accessories,50.92,139.6,124.01,38.5,33.0,55.2,4.38,12.0,Regular,7968.99
+PRD-1572,Nomad RFID Leather Wallet Classic,Accessories,17.59,39.82,48.03,249.2,78.0,118.4,4.3,20.0,Black Friday,4994.43
+PRD-1573,TechSling Modular Crossbody Classic,Accessories,21.24,38.9,47.17,377.0,204.0,168.0,4.23,30.0,Black Friday,6467.37
+PRD-1574,PolarShade Polarized Sunglasses Classic,Accessories,16.0,52.24,40.87,45.4,107.0,95.5,4.12,10.0,Summer Sale,4990.41
+PRD-1575,MagMount Aluminum Laptop Stand Classic,Accessories,17.94,37.34,42.57,179.1,284.0,157.0,4.39,0.0,Regular,5973.27
+PRD-1576,TravelCube Compression 6-Pack Classic,Accessories,11.6,24.8,26.58,173.8,96.0,146.4,4.95,10.0,Regular,3843.49
+PRD-1577,AeroSound ANC Wireless Headphones Compact,Electronics,57.42,124.89,105.69,33.7,151.0,54.4,4.23,12.0,Regular,6349.88
+PRD-1578,UltraView 27in 4K IPS Monitor Compact,Electronics,169.32,308.81,262.55,22.6,22.0,47.4,3.32,5.0,Regular,13851.66
+PRD-1579,HyperCharge 100W GaN Station Compact,Electronics,25.11,55.7,58.34,112.7,113.0,88.9,4.1,10.0,Festive Peak,5190.71
+PRD-1580,Lumina RGB Mechanical Keyboard Compact,Electronics,43.39,118.47,93.32,37.4,66.0,60.4,4.3,10.0,Back to School,6916.33
+PRD-1581,StudioMic USB-C Condenser Compact,Electronics,37.24,75.59,78.65,52.7,52.0,49.5,4.3,20.0,Regular,3658.78
+PRD-1582,PulseTab Pro 11in Tablet Compact,Electronics,227.54,262.94,344.7,67.4,94.0,45.7,4.57,0.0,Regular,11618.42
+PRD-1583,Merino Wool Crewneck Sweater Compact,Fashion & Apparel,29.57,63.13,73.49,102.1,47.0,78.7,4.21,10.0,Regular,5046.29
+PRD-1584,Nordic Trail Waterproof Jacket Compact,Fashion & Apparel,59.56,155.04,125.28,29.4,76.0,59.1,3.25,20.0,Festive Peak,9063.47
+PRD-1585,UrbanSlim Selvedge Denim Compact,Fashion & Apparel,28.81,44.97,59.01,175.0,116.0,101.9,4.01,15.0,Back to School,4680.2
+PRD-1586,CloudKnit Performance Hoodie Compact,Fashion & Apparel,25.91,60.07,53.48,77.9,153.0,120.1,3.84,10.0,Summer Sale,7709.95
+PRD-1587,Classic Leather Chelsea Boots Compact,Fashion & Apparel,59.65,119.03,120.96,85.3,78.0,72.7,4.21,10.0,Black Friday,8919.35
+PRD-1588,Linen Breeze Tailored Blazer Compact,Fashion & Apparel,50.49,137.86,115.2,26.5,62.0,45.1,4.3,0.0,Summer Sale,6468.37
+PRD-1589,BaristaPro Espresso Machine Compact,Home & Kitchen,164.4,334.82,327.27,46.6,70.0,46.9,4.55,0.0,Festive Peak,16463.83
+PRD-1590,PureAir HEPA Smart Purifier Compact,Home & Kitchen,85.41,167.86,156.69,62.7,91.0,86.0,4.91,0.0,Back to School,14307.34
+PRD-1591,NordicCast Dutch Oven 5QT Compact,Home & Kitchen,38.36,68.07,81.44,84.5,87.0,72.6,4.35,0.0,Summer Sale,5224.12
+PRD-1592,Precision Brew Pour-Over Kettle Compact,Home & Kitchen,31.31,56.35,59.75,124.1,147.0,125.0,3.83,10.0,Festive Peak,7181.88
+PRD-1593,ChefEdge Damascus Knife Set Compact,Home & Kitchen,49.45,89.01,105.11,130.3,78.0,71.3,4.69,25.0,Holiday Season,6084.06
+PRD-1594,SilentSpin Countertop Blender Compact,Home & Kitchen,47.11,122.73,99.11,38.2,200.0,64.6,4.23,0.0,Summer Sale,7527.0
+PRD-1595,HydraGlow Vitamin C Serum Compact,Beauty & Personal Care,12.41,38.93,32.55,58.5,105.0,97.4,3.85,20.0,Regular,3841.53
+PRD-1596,Peptide Barrier Repair Cream Compact,Beauty & Personal Care,11.93,27.86,32.05,227.3,197.0,174.2,4.5,15.0,Regular,4778.16
+PRD-1597,Botanical Scalp Revival Oil Compact,Beauty & Personal Care,11.25,29.16,28.52,158.6,492.0,164.9,3.94,5.0,Holiday Season,5139.04
+PRD-1598,SilkTouch Ionic Hair Dryer Compact,Beauty & Personal Care,51.09,125.36,114.48,53.5,100.0,74.3,4.08,30.0,Regular,8873.28
+PRD-1599,Mineral Sheer SPF 50 Fluid Compact,Beauty & Personal Care,8.27,25.42,21.16,146.8,665.0,224.3,4.95,15.0,Regular,5854.86
+PRD-1600,NightRenew Retinol Elixir Compact,Beauty & Personal Care,16.33,45.17,44.54,147.2,86.0,165.6,4.56,5.0,Summer Sale,7582.33
+PRD-1011,Classic Leather Chelsea Boots,Fashion & Apparel,57.82,134.52,109.42,32.1,43.0,71.1,4.62,0.0,Regular,9910.53
+PRD-1046,CloudKnit Performance Hoodie Pro,Fashion & Apparel,27.24,58.64,60.2,105.3,60.0,111.2,4.02,0.0,Back to School,6446.27
+PRD-1079,Merino Wool Crewneck Sweater SE,Fashion & Apparel,27.08,54.7,62.14,162.1,144.0,115.7,4.69,5.0,Back to School,6528.83
+PRD-1121,BaristaPro Espresso Machine Gen 2,Home & Kitchen,148.16,299.93,294.25,37.3,38.0,35.9,4.35,10.0,Back to School,10169.46
+PRD-1156,Linen Breeze Tailored Blazer Lite,Fashion & Apparel,46.9,101.81,114.67,80.9,84.0,65.3,3.94,15.0,Regular,6355.36
+PRD-1201,Botanical Scalp Revival Oil Plus,Beauty & Personal Care,10.17,21.83,25.61,195.8,84.0,123.6,4.67,0.0,Holiday Season,2600.07
